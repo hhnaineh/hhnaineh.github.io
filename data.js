@@ -1,23 +1,23 @@
 /* ==========================================================================
    HASAN HNAINEH — EXECUTIVE MONOGRAPH & GOVERNANCE LAB
    Single source of truth for all 6 pages.
-   Edit config.email and config.linkedin below before publishing publicly.
+   Contact channels and executive content shared across the portfolio.
    ========================================================================== */
 
 window.PORTFOLIO_DATA = {
   config: {
-    name: "Hasan Hnaineh",
-    nameArabic: "حسن حنينة",
-    role: "Senior HR Leader & Organizational Governance Architect",
-    location: "Beirut, Lebanon",
-    regions: "Lebanon · UAE · Qatar · KSA",
-    languages: "Arabic (Native) · English (Fluent)",
-    github: "https://github.com/hhnaineh",
-    githubHandle: "hhnaineh",
-    // Populate these two fields when ready to publish:
-    email: "",
-    linkedin: ""
-  },
+  "name": "Hasan Hnaineh",
+  "nameArabic": "حسن حنينة",
+  "role": "Senior HR Leader & Executive Business Partner",
+  "location": "Beirut, Lebanon",
+  "regions": "Lebanon · UAE · Qatar · KSA",
+  "languages": "Arabic (Native) · English (Fluent)",
+  "github": "https://github.com/hhnaineh",
+  "githubHandle": "hhnaineh",
+  "email": "hhnaineh@gmail.com",
+  "linkedin": "",
+  "phone": "+961 3 621426"
+},
 
   metrics: [
     { value: "20+", label: "Years of Leadership", detail: "Progressive mandate since 1996" },
@@ -27,82 +27,103 @@ window.PORTFOLIO_DATA = {
   ],
 
   executiveSummary: {
-    en: {
-      kicker: "Executive Positioning",
-      headline: "Senior HR leader with 20+ years building and governing HR, quality, and administration functions across Lebanon, the UAE, Qatar, and Saudi Arabia.",
-      body: "Track record of establishing HR departments from inception — organizational structures, policy hierarchies, and workforce planning systems — and standardizing practices across multi-affiliate corporate groups. Combines hands-on operational depth in payroll, custom HRIS development, ISO 9001:2015 quality auditing, and labor compliance with direct executive partnership on strategic planning and employee relations.",
-      nowTitle: "Currently Architecting",
-      nowText: "A clean-sheet Centralized Action Control & Governance Framework benchmarked against enterprise ERPs, alongside a Living Quality Management System that converts static ISO policies into role-based procedures, workflows, onboarding training, and task-weighted workload intelligence."
-    },
-    ar: {
-      kicker: "ملخص تنفيذي",
-      headline: "قائد تنفيذي في الموارد البشرية والحوكمة المؤسسية بخبرة تتجاوز 20 عاماً في لبنان والإمارات وقطر والمملكة العربية السعودية.",
-      body: "سجل حافل في تأسيس إدارات الموارد البشرية والشؤون الإدارية من الصفر — بما يشمل الهياكل التنظيمية، وأطر السياسات، وأنظمة تخطيط القوى العاملة — وتوحيد الممارسات عبر المجموعات متعددة الشركات. يجمع بين الخبرة العملية العميقة في الرواتب، وتطوير أنظمة الموارد البشرية، وتدقيق الجودة ISO 9001:2015، والامتثال لقوانين العمل، وبين الشراكة المباشرة مع الإدارة العليا في التخطيط الاستراتيجي وعلاقات الموظفين.",
-      nowTitle: "التركيز الاستراتيجي الحالي",
-      nowText: "تصميم إطار عمل مركزي للتحكم بالقرارات والحوكمة الإدارية وفق معايير أنظمة الـ ERP العالمية، إلى جانب إعادة هندسة نظام إدارة الجودة لتحويل السياسات إلى إجراءات عملية، ومسارات عمل، ومواد تدريبية، ومؤشرات دقيقة لقياس أعباء الوظائف."
-    }
+  "en": {
+    "kicker": "Executive Positioning",
+    "headline": "Senior HR Leader & Executive Business Partner",
+    "body": "C-suite and ownership advisor with 20+ years of progressive HR and administration leadership across Lebanon, UAE, Qatar, and KSA. Delivered three greenfield HR build-outs and multi-affiliate standardization for 200–3,500+ staff, combining ISO 9001:2015 auditing with payroll, biometric attendance, and Access HR digitalization. Connects workforce planning to operations through productivity KPIs, including output per employee per hour. Available for immediate executive transition across Lebanon and the GCC.",
+    "nowTitle": "Currently Architecting",
+    "nowText": "A clean-sheet Centralized Action Control & Governance Framework benchmarked against enterprise ERPs, alongside a Living Quality Management System that converts static ISO policies into role-based procedures, workflows, onboarding training, and task-weighted workload intelligence."
   },
+  "ar": {
+    "kicker": "ملخص تنفيذي",
+    "headline": "قائد موارد بشرية أول وشريك أعمال تنفيذي",
+    "body": "مستشار للإدارة التنفيذية والمالكين بخبرة تتجاوز 20 عاماً في لبنان والإمارات وقطر والسعودية. أسّس ثلاث إدارات موارد بشرية ووحّد الممارسات عبر شركات تضم 200 إلى أكثر من 3,500 موظف، مع تدقيق ISO 9001:2015 ورقمنة الرواتب والحضور بالبصمة وقواعد Access. ربط تخطيط القوى العاملة بمؤشرات الإنتاج لكل موظف في الساعة. متاح للانتقال التنفيذي الفوري في لبنان والخليج.",
+    "nowTitle": "التركيز الاستراتيجي الحالي",
+    "nowText": "تصميم إطار عمل مركزي للتحكم بالقرارات والحوكمة الإدارية وفق معايير أنظمة الـ ERP العالمية، إلى جانب إعادة هندسة نظام إدارة الجودة لتحويل السياسات إلى إجراءات عملية، ومسارات عمل، ومواد تدريبية، ومؤشرات دقيقة لقياس أعباء الوظائف."
+  }
+},
 
   achievements: [
-    {
-      index: "01",
-      scope: "Lebanon · UAE · KSA",
-      title: "Built HR & Administration Functions From Inception (3×)",
-      text: "Established full HR departments from zero at Dar Alkhaleege (Jeddah), Al Wasit Group (Dubai), and Araco & Affiliates (Beirut) — designing org structures, policy frameworks, and workforce planning systems."
-    },
-    {
-      index: "02",
-      scope: "13-Year Group Mandate",
-      title: "Cross-Affiliate HR Standardization",
-      text: "Harmonized HR policies, reporting hierarchies, and internal accountability controls across distinct corporate affiliates at Araco and Affiliates."
-    },
-    {
-      index: "03",
-      scope: "ISO 9001:2015 Auditor",
-      title: "Uninterrupted Multi-Site Quality Certification",
-      text: "Led ISO 9001:2015 implementation, internal and external audit cycles, and compliance training across multi-site operations without certification lapse."
-    },
-    {
-      index: "04",
-      scope: "200 – 3,500+ Headcount",
-      title: "Full-Spectrum Workforce Operations at Scale",
-      text: "Managed recruitment, employee relations, payroll governance, camp/site logistics, and labor compliance across manufacturing, heavy contracting, and services."
-    },
-    {
-      index: "05",
-      scope: "Oracle ERP · Access · Excel",
-      title: "Custom HR, Payroll & Fixed-Asset Digitalization",
-      text: "Engineered custom HR/payroll databases and Oracle fixed-asset registries that eliminated manual reconciliation bottlenecks and cut reporting errors."
-    }
-  ],
+  {
+    "index": "01",
+    "scope": "Lebanon · UAE · KSA",
+    "title": "Greenfield HR Build-Outs (3×)",
+    "text": "Lebanon, UAE, and KSA — organizational structures, handbooks, policies, and workforce planning."
+  },
+  {
+    "index": "02",
+    "scope": "13-Year Group Mandate",
+    "title": "Multi-Affiliate Governance & Standardization",
+    "text": "13-year progressive mandate at Araco and Affiliates aligning policies and accountability across entities."
+  },
+  {
+    "index": "03",
+    "scope": "Multi-Site Quality",
+    "title": "Uninterrupted ISO 9001:2015 Certification",
+    "text": "Multi-site implementation, internal and external audits, and compliance training."
+  },
+  {
+    "index": "04",
+    "scope": "PlastiLab · Manufacturing",
+    "title": "Operations-Linked Workforce Productivity",
+    "text": "Partnered with manufacturing operations at PlastiLab to define staffing models and output per employee per hour KPIs to flag shortfalls early."
+  },
+  {
+    "index": "05",
+    "scope": "Workforce Intelligence",
+    "title": "HR Systems & Real-Time Workforce Visibility",
+    "text": "Biometric fingerprint systems, a group-wide MS Access HR database, Excel dashboards, and Oracle HR / Fixed Assets ERP experience."
+  }
+],
 
   /* Concrete Executive Scope Pillars — zero arbitrary "%" skill bars */
   competencies: [
-    {
-      index: "01",
-      category: "HR Strategy & Organizational Design",
-      proof: "3× Greenfield Build-Outs · Group Standardization",
-      skills: ["Organizational Structuring", "Workforce Planning", "Cross-Entity Governance", "Executive Advisory"]
-    },
-    {
-      index: "02",
-      category: "Quality Governance & Labor Compliance",
-      proof: "13 Yrs ISO 9001:2015 · Certified Internal Auditor",
-      skills: ["ISO 9001:2015 Auditing", "Policy & Procedure Systems", "Labor & Social Security Law", "Internal Controls"]
-    },
-    {
-      index: "03",
-      category: "HRIS, Payroll & Systems Digitalization",
-      proof: "Oracle HR & Fixed Assets · MS Access Certified",
-      skills: ["Payroll Governance", "Relational HR Databases", "Budgeting Dashboards", "Workflow Automation"]
-    },
-    {
-      index: "04",
-      category: "Regional Operations & Employee Relations",
-      proof: "4 Markets · 200 to 3,500+ Employees",
-      skills: ["Lebanon & GCC Operations", "Multi-Site Administration", "Complex ER Resolution", "Change Leadership"]
-    }
-  ],
+  {
+    "index": "01",
+    "category": "Strategy & Org Design",
+    "proof": "",
+    "skills": [
+      "Executive HR Business Partnering",
+      "Organizational Structuring",
+      "Workforce Planning",
+      "Multi-Affiliate HR Standardization",
+      "Change Leadership"
+    ]
+  },
+  {
+    "index": "02",
+    "category": "Governance & Quality",
+    "proof": "",
+    "skills": [
+      "ISO 9001:2015 Internal Auditing",
+      "Policy & Procedure Architecture",
+      "Labor & Social Security Compliance",
+      "Complex Employee Relations"
+    ]
+  },
+  {
+    "index": "03",
+    "category": "HR Systems & Analytics",
+    "proof": "",
+    "skills": [
+      "Payroll Governance",
+      "Biometric Attendance",
+      "Workforce Productivity KPIs",
+      "Oracle HR & Fixed Assets ERP",
+      "MS Access & Excel Dashboards"
+    ]
+  },
+  {
+    "index": "04",
+    "category": "Regional Operations",
+    "proof": "",
+    "skills": [
+      "Greenfield Department Build-Outs",
+      "Lebanon & GCC (UAE, Qatar, KSA)",
+      "Manufacturing, Heavy Contracting & Multi-Site Administration"
+    ]
+  }
+],
 
   /* Precision Geographic Hubs for Interactive Architectural Map & Rail */
   regionsMap: [
@@ -153,115 +174,134 @@ window.PORTFOLIO_DATA = {
   ],
 
   career: [
-    {
-      id: "plastilab",
-      period: "2023 — 2025",
-      exactPeriod: "Mar 2023 – Sep 2025",
-      spanYears: 2.5,
-      role: "HR & Administration Manager",
-      company: "PlastiLab",
-      location: "Beirut, Lebanon",
-      countryCode: "LB",
-      sector: "Industrial Manufacturing",
-      tags: ["digital", "operations"],
-      summary: "Owned end-to-end HR strategy execution and administration digitalization for a manufacturing enterprise.",
-      bullets: [
-        "Directed full-lifecycle HR operations: recruitment, onboarding, performance management, payroll control, attendance, and labor law compliance.",
-        "Acted as the direct executive bridge between leadership and staff — resolving complex employee-relations cases and reinforcing policy fairness.",
-        "Managed administration covering office logistics, employee accommodation, facilities, and controlled internal documentation.",
-        "Replaced manual administrative workflows with self-built digital tools, improving accuracy and cutting turnaround time."
-      ]
-    },
-    {
-      id: "araco",
-      period: "2009 — 2022",
-      exactPeriod: "2009 – 2022 · 13 Years",
-      spanYears: 13,
-      role: "HR & Quality Manager / HR & Administration Manager",
-      company: "Araco and Affiliates",
-      location: "Beirut, Lebanon",
-      countryCode: "LB",
-      sector: "Multi-Affiliate Corporate Group",
-      tags: ["greenfield", "iso", "multisite"],
-      summary: "Progressive 13-year executive mandate building both HR and Quality Management departments from inception across a multi-affiliate group.",
-      bullets: [
-        "Established HR and Quality Management from zero — defining operating procedures, internal controls, reporting structures, and governance standards.",
-        "Partnered directly with senior management on workforce planning and cross-affiliate HR standardization group-wide.",
-        "Directed full-spectrum HR: policy architecture, recruitment, onboarding, training, performance management, employee relations, and org design.",
-        "Implemented and sustained ISO 9001:2015 certification across multiple affiliates; led internal and external audit cycles and staff compliance training."
-      ]
-    },
-    {
-      id: "alwasit",
-      period: "2007 — 2009",
-      exactPeriod: "2007 – 2009",
-      spanYears: 2,
-      role: "HR & Administration Manager",
-      company: "Al Wasit Group",
-      location: "Dubai, UAE",
-      countryCode: "AE",
-      sector: "Multi-Department Group",
-      tags: ["greenfield", "multisite"],
-      summary: "Architected foundational HR governance, workforce planning tools, and employee policies for a scaling UAE operation.",
-      bullets: [
-        "Designed organizational structures, workforce planning models, and core employee policies across multiple growing departments.",
-        "Introduced a standardized Employee Handbook and consistent HR practices, raising accountability across business units.",
-        "Managed full-cycle recruitment, UAE visa processing, and strategic HR advisory for department heads."
-      ]
-    },
-    {
-      id: "bemco",
-      period: "2006 — 2007",
-      exactPeriod: "2006 – 2007",
-      spanYears: 1.5,
-      role: "Site Administration Manager",
-      company: "Bemco Contracting Co. — NDIA Project",
-      location: "Doha, Qatar",
-      countryCode: "QA",
-      sector: "Mega-Project Contracting",
-      tags: ["digital", "operations"],
-      summary: "Led site administration and deployed a custom HR/payroll system for a high-volume New Doha International Airport workforce.",
-      bullets: [
-        "Directed full site administration for a large project workforce: payroll, fleet, logistics, warehousing, camp accommodation, and interdepartmental operations.",
-        "Designed, deployed, and supported a new custom HR/payroll system, training administrative staff on daily execution.",
-        "Coordinated mass recruitment mobilization, attendance tracking, and operational reporting."
-      ]
-    },
-    {
-      id: "daralkhaleege",
-      period: "2004 — 2006",
-      exactPeriod: "2004 – 2006",
-      spanYears: 2,
-      role: "HR & Administration Manager",
-      company: "Dar Alkhaleege Group",
-      location: "Jeddah, KSA",
-      countryCode: "SA",
-      sector: "Commercial & Services Group",
-      tags: ["greenfield"],
-      summary: "Built HR, accounting administration, and sales support infrastructure from scratch for a high-volume Saudi enterprise.",
-      bullets: [
-        "Established HR, accounting, and sales administration functions from zero — policies, procedures, customer-service systems, and team structures.",
-        "Led employee development initiatives and daily logistics supporting high-velocity client operations."
-      ]
-    },
-    {
-      id: "averda",
-      period: "1996 — 2003",
-      exactPeriod: "1996 – 2003 · 7 Years",
-      spanYears: 7,
-      role: "Group Fixed Assets Controller / Group HR Officer / Admin & Personnel Officer",
-      company: "Averda Group (formerly SEG)",
-      location: "Beirut, Lebanon",
-      countryCode: "LB",
-      sector: "Environmental Services (3,500+ Scale)",
-      tags: ["digital", "multisite"],
-      summary: "Seven-year foundation spanning group HR administration, shift workforce operations, and Oracle ERP fixed-asset digitalization.",
-      bullets: [
-        "Executed payroll processing, HR management reporting, hiring coordination, compliance documentation, and large-scale shift operations.",
-        "Digitized group fixed-asset inventories in Oracle ERP and authored asset-tracking and management-reporting controls."
-      ]
-    }
-  ],
+  {
+    "id": "plastilab",
+    "period": "2023 — 2025",
+    "exactPeriod": "Mar 2023 – Sep 2025",
+    "spanYears": 2.5,
+    "role": "HR & Administration Manager",
+    "company": "PlastiLab",
+    "location": "Beirut, Lebanon",
+    "countryCode": "LB",
+    "sector": "Industrial Manufacturing",
+    "tags": [
+      "digital",
+      "operations"
+    ],
+    "summary": "Connected manufacturing workforce planning to productivity measurement and digital HR operations.",
+    "bullets": [
+      "Partnered with operations leadership to define staffing models and output per employee per hour KPIs, flagging workforce productivity shortfalls early.",
+      "Built custom digital tools to replace manual administrative workflows.",
+      "Directed recruitment, onboarding, performance management, payroll, attendance, and labor compliance.",
+      "Advised executives on complex employee relations and managed facilities, accommodation, and administration."
+    ]
+  },
+  {
+    "id": "araco",
+    "period": "2009 — 2022",
+    "exactPeriod": "2009 – 2022 · 13 Years",
+    "spanYears": 13,
+    "role": "HR & Quality Manager / HR & Administration Manager",
+    "company": "Araco and Affiliates",
+    "location": "Beirut, Lebanon",
+    "countryCode": "LB",
+    "sector": "Multi-Affiliate Corporate Group",
+    "tags": [
+      "greenfield",
+      "iso",
+      "multisite"
+    ],
+    "summary": "Progressive 13-year executive mandate building both HR and Quality Management departments from inception across a multi-affiliate group.",
+    "bullets": [
+      "Built HR and Quality functions from inception, establishing structures, procedures, and internal controls.",
+      "Implemented biometric fingerprint attendance and a group-wide MS Access HR database for real-time workforce visibility across affiliates.",
+      "Aligned policies, reporting responsibilities, and workforce planning across group entities.",
+      "Sustained uninterrupted ISO 9001:2015 certification through internal/external audits and compliance training.",
+      "Led recruitment, onboarding, learning, performance management, payroll governance, and employee relations."
+    ]
+  },
+  {
+    "id": "alwasit",
+    "period": "2007 — 2009",
+    "exactPeriod": "2007 – 2009",
+    "spanYears": 2,
+    "role": "HR & Administration Manager",
+    "company": "Al Wasit Group",
+    "location": "Dubai, UAE",
+    "countryCode": "AE",
+    "sector": "Multi-Department Group",
+    "tags": [
+      "greenfield",
+      "multisite"
+    ],
+    "summary": "Architected foundational HR governance, workforce planning tools, and employee policies for a scaling UAE operation.",
+    "bullets": [
+      "Designed organizational structures, workforce planning models, and core employee policies across multiple growing departments.",
+      "Introduced a standardized Employee Handbook and consistent HR practices, raising accountability across business units.",
+      "Managed full-cycle recruitment, UAE visa processing, and strategic HR advisory for department heads."
+    ]
+  },
+  {
+    "id": "bemco",
+    "period": "2006 — 2007",
+    "exactPeriod": "2006 – 2007",
+    "spanYears": 1.5,
+    "role": "Site Administration Manager",
+    "company": "Bemco Contracting Co. — NDIA Project",
+    "location": "Doha, Qatar",
+    "countryCode": "QA",
+    "sector": "Mega-Project Contracting",
+    "tags": [
+      "digital",
+      "operations"
+    ],
+    "summary": "Led site administration and deployed a custom HR/payroll system for a high-volume New Doha International Airport workforce.",
+    "bullets": [
+      "Directed full site administration for a large project workforce: payroll, fleet, logistics, warehousing, camp accommodation, and interdepartmental operations.",
+      "Designed, deployed, and supported a new custom HR/payroll system, training administrative staff on daily execution.",
+      "Coordinated mass recruitment mobilization, attendance tracking, and operational reporting."
+    ]
+  },
+  {
+    "id": "daralkhaleege",
+    "period": "2004 — 2006",
+    "exactPeriod": "2004 – 2006",
+    "spanYears": 2,
+    "role": "HR & Administration Manager",
+    "company": "Dar Alkhaleege Group",
+    "location": "Jeddah, KSA",
+    "countryCode": "SA",
+    "sector": "Commercial & Services Group",
+    "tags": [
+      "greenfield"
+    ],
+    "summary": "Built HR, accounting administration, and sales support infrastructure from scratch for a high-volume Saudi enterprise.",
+    "bullets": [
+      "Established HR, accounting, and sales administration functions from zero — policies, procedures, customer-service systems, and team structures.",
+      "Led employee development initiatives and daily logistics supporting high-velocity client operations."
+    ]
+  },
+  {
+    "id": "averda",
+    "period": "1996 — 2003",
+    "exactPeriod": "1996 – 2003 · 7 Years",
+    "spanYears": 7,
+    "role": "Group Fixed Assets Controller / Group HR Officer / Admin & Personnel Officer",
+    "company": "Averda Group (formerly SEG)",
+    "location": "Beirut, Lebanon",
+    "countryCode": "LB",
+    "sector": "Environmental Services (3,500+ Scale)",
+    "tags": [
+      "digital",
+      "multisite"
+    ],
+    "summary": "Seven-year foundation spanning group HR administration, shift workforce operations, and Oracle ERP fixed-asset digitalization.",
+    "bullets": [
+      "Supported 3,500+ employee enterprise operations through shift administration, payroll processing, hiring coordination, and HR reporting.",
+      "Digitized group fixed-asset inventories in Oracle ERP and established asset-tracking and reporting controls."
+    ]
+  }
+],
 
   caseStudies: [
     {
@@ -323,7 +363,7 @@ window.PORTFOLIO_DATA = {
     {
       id: "iso-certification",
       number: "04",
-      status: "Proven · 13 Years",
+      status: "Proven · Multi-Site",
       statusType: "proven",
       domain: "ISO 9001:2015 Quality Governance",
       title: "Multi-Affiliate ISO 9001:2015 Certification & Audit Cycles",

@@ -74,13 +74,12 @@
     const isProfile = document.body.dataset.page === "profile";
     ["#printCvBtn", "#dossierPrintBtn"].forEach((id) => {
       $(id)?.addEventListener("click", () => {
-        if (isProfile) window.print();
-        else window.location.href = "profile.html?print=1";
+        window.location.href = "cv.html";
       });
     });
 
     if (isProfile && new URLSearchParams(window.location.search).get("print") === "1") {
-      setTimeout(() => window.print(), 450);
+      window.location.replace("cv.html");
     }
 
     const progress = $("#scrollProgress");
@@ -354,7 +353,7 @@
         <div class="cred-col">
           <h3>Education &amp; Languages</h3>
           <ul class="cred-list">
-            <li><strong>${esc(edu.degree)}</strong><span>${esc(edu.minor)} · ${esc(edu.institution)} (${esc(edu.period)})</span></li>
+            <li><strong>${esc(edu.degree)}</strong><span>${esc(edu.minor)} · ${esc(edu.institution)}</span></li>
             <li><strong>Bilingual Fluency</strong><span>${esc(DATA.config.languages)}</span></li>
           </ul>
         </div>
@@ -1054,6 +1053,7 @@
         <a class="text-link" href="${esc(cfg.github)}" target="_blank" rel="noopener">View Profile →</a>
       </div>
       ${emailRow}
+      <div class="channel-row"><div><strong>Phone</strong><span>${esc(cfg.phone)}</span></div><a class="text-link" href="tel:+9613621426">Call →</a></div>
       ${liRow}
       <div class="channel-row">
         <div><strong>Base &amp; Regional Reach</strong><span>${esc(cfg.location)} · ${esc(cfg.regions)}</span></div>

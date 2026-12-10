@@ -1930,3 +1930,14 @@ input[type="range"].hairline-range::-moz-range-thumb {
   .cred-columns { grid-template-columns: repeat(3, 1fr); gap: 14pt; }
   .reveal { opacity: 1 !important; transform: none !important; }
 }
+
+/* Scannable executive credentials and print contact masthead. */
+.scope-matrix, .cred-columns { grid-template-columns: 1fr; }
+.scope-proof:empty { display:none; }
+.print-contact { display:none; }
+@media print {
+ html, body { background:#FFFFFF !important; color:#111111 !important; }
+ .scope-matrix, .cred-columns { display:block; }
+ .scope-quad, .cred-col { break-inside:avoid; margin-bottom:10pt; }
+ .print-contact { display:block; color:#111111; font-size:9pt; margin-bottom:10pt; }
+}
