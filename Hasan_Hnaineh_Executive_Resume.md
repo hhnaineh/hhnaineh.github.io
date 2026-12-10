@@ -4,7 +4,7 @@
 
 Regional HR Strategy · Organizational Governance · ISO 9001:2015 · HR Systems & Workforce Analytics
 
-Beirut, Lebanon (Lebanon & GCC Mobility) · +961 3 621426 · hhnaineh@gmail.com · github.com/hhnaineh
+Beirut, Lebanon (Lebanon & GCC Mobility) · +961 3 621426 · hhnaineh@gmail.com · github.com/hhnaineh · https://www.linkedin.com/in/hasanhnaineh
 
 ## Professional Summary
 

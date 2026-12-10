@@ -1941,3 +1941,9 @@ input[type="range"].hairline-range::-moz-range-thumb {
  .scope-quad, .cred-col { break-inside:avoid; margin-bottom:10pt; }
  .print-contact { display:block; color:#111111; font-size:9pt; margin-bottom:10pt; }
 }
+
+.quick-contact { display:flex; flex-wrap:wrap; gap:.7rem; }
+.engagement-heading { margin-top:2.5rem; }
+.footer-social { margin-bottom:1rem; }
+.channel-row > div { min-width:0; }
+.channel-row span { overflow-wrap:anywhere; }

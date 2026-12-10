@@ -1039,27 +1039,17 @@
     if (!channels) return;
 
     const cfg = DATA.config;
-    const emailRow = cfg.email
-      ? `<div class="channel-row"><div><strong>Direct Email</strong><span>${esc(cfg.email)}</span></div><a class="text-link" href="mailto:${esc(cfg.email)}">Send Email →</a></div>`
-      : `<div class="channel-row"><div><strong>Direct Email</strong><span>Configure in <code>data.js</code> or connect via GitHub</span></div><span class="mono" style="font-size:0.72rem;color:var(--muted);">PRIVATE</span></div>`;
-
-    const liRow = cfg.linkedin
-      ? `<div class="channel-row"><div><strong>LinkedIn</strong><span>Executive profile &amp; endorsements</span></div><a class="text-link" href="${esc(cfg.linkedin)}" target="_blank" rel="noopener">Connect →</a></div>`
-      : "";
-
+    const quick = $("#quickContact");
+    if (quick) quick.innerHTML = `
+      <a class="btn btn-primary" href="mailto:${esc(cfg.email)}">Email me</a>
+      <a class="btn" href="${esc(cfg.linkedin)}" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="Hasan_Hnaineh_Executive_Resume.pdf" download>Download CV (PDF)</a>`;
     channels.innerHTML = `
-      <div class="channel-row">
-        <div><strong>GitHub</strong><span>github.com/${esc(cfg.githubHandle)}</span></div>
-        <a class="text-link" href="${esc(cfg.github)}" target="_blank" rel="noopener">View Profile →</a>
-      </div>
-      ${emailRow}
+      <div class="channel-row"><div><strong>Email</strong><span>${esc(cfg.email)}</span></div><a class="text-link" href="mailto:${esc(cfg.email)}">Email me →</a></div>
+      <div class="channel-row"><div><strong>LinkedIn</strong><span>linkedin.com/in/hasanhnaineh</span></div><a class="text-link" href="${esc(cfg.linkedin)}" target="_blank" rel="noopener">View profile →</a></div>
       <div class="channel-row"><div><strong>Phone</strong><span>${esc(cfg.phone)}</span></div><a class="text-link" href="tel:+9613621426">Call →</a></div>
-      ${liRow}
-      <div class="channel-row">
-        <div><strong>Base &amp; Regional Reach</strong><span>${esc(cfg.location)} · ${esc(cfg.regions)}</span></div>
-        <span class="mono" style="font-size:0.72rem;color:var(--accent);">GMT+2</span>
-      </div>
-    `;
+      <div class="channel-row"><div><strong>GitHub</strong><span>github.com/${esc(cfg.githubHandle)}</span></div><a class="text-link" href="${esc(cfg.github)}" target="_blank" rel="noopener">View profile →</a></div>
+      <div class="channel-row"><div><strong>Location &amp; Mobility</strong><span>Beirut, Lebanon · Lebanon &amp; GCC mobility</span></div></div>`;
 
     function buildBrief() {
       const topic = $("#inqTopic").value;
@@ -1072,7 +1062,7 @@
     $("#copyBriefBtn")?.addEventListener("click", async () => {
       try {
         await navigator.clipboard.writeText(buildBrief());
-        showToast("Executive inquiry brief copied");
+        showToast("Introduction copied");
       } catch (_) {
         showToast("Copy unavailable — please select text manually");
       }

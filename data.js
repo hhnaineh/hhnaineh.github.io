@@ -15,7 +15,7 @@ window.PORTFOLIO_DATA = {
   "github": "https://github.com/hhnaineh",
   "githubHandle": "hhnaineh",
   "email": "hhnaineh@gmail.com",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/in/hasanhnaineh",
   "phone": "+961 3 621426"
 },
 
