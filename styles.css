@@ -1947,3 +1947,16 @@ input[type="range"].hairline-range::-moz-range-thumb {
 .footer-social { margin-bottom:1rem; }
 .channel-row > div { min-width:0; }
 .channel-row span { overflow-wrap:anywhere; }
+/* Keep the introductory proof visible in the first desktop screen. */
+.hero { padding:clamp(2rem,4vw,3.5rem) 0 0; }
+.hero-kicker { margin-bottom:1.6rem; padding-bottom:1rem; }
+.hero-headline { font-size:clamp(2.6rem,5.6vw,4.9rem); max-width:19ch; line-height:1.04; }
+.hero-headline > span { display:block; }
+.hero-intro { margin-bottom:1.7rem; gap:1.5rem; }
+.hero-portrait { width:clamp(140px,17vw,210px); }
+.hero-lower { padding-bottom:2rem; gap:2rem; }
+@media (max-width:640px) {
+ .hero-headline { font-size:clamp(1.5rem,8vw,2.6rem); max-width:none; }
+ .hero-intro { gap:1.2rem; }
+ .hero-portrait { width:140px; }
+}
