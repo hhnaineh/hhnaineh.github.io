@@ -165,12 +165,16 @@
      3. Bilingual Executive Brief & Achievements Ledger
      ------------------------------------------------------------------------ */
   function initBriefAndAchievements() {
-    const briefEl = $("#executiveBrief");
+    const briefEl = $("#executiveBrief") || $("#overviewBrief");
     if (briefEl) {
       const renderBrief = (lang) => {
         const c = DATA.executiveSummary[lang] || DATA.executiveSummary.en;
         briefEl.classList.toggle("rtl-mode", lang === "ar");
-        briefEl.innerHTML = `
+        briefEl.lang = lang;
+        briefEl.dir = lang === "ar" ? "rtl" : "ltr";
+        briefEl.innerHTML = briefEl.id === "overviewBrief"
+          ? `<p>${esc(c.body)}</p><p><strong>${esc(c.nowTitle)}</strong><br />${esc(c.nowText)}</p>`
+          : `
           <p class="brief-lead">${esc(c.headline)}</p>
           <p class="brief-body">${esc(c.body)}</p>
           <div class="mandate-note">
@@ -180,10 +184,15 @@
         `;
       };
       renderBrief("en");
+      $$(".lang-btn").forEach((btn) => btn.setAttribute("aria-pressed", String(btn.dataset.lang === "en")));
       $$(".lang-btn").forEach((btn) => {
         btn.addEventListener("click", () => {
-          $$(".lang-btn").forEach((b) => b.classList.remove("active"));
+          $(".lang-toggle")?.querySelectorAll(".lang-btn").forEach((b) => {
+            b.classList.remove("active");
+            b.setAttribute("aria-pressed", "false");
+          });
           btn.classList.add("active");
+          btn.setAttribute("aria-pressed", "true");
           renderBrief(btn.dataset.lang);
         });
       });
