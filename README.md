@@ -27,3 +27,7 @@ Replace assets/hasan.jpg with a well-lit, head-and-shoulders portrait: square, a
 ## Verification
 
 Check JavaScript syntax with node --check data.js and node --check app.js. Open all seven pages locally; check console errors, internal links, 390px horizontal overflow, and both color themes. On the homepage at 1360×900, verify a two-line headline and metrics above the fold; wait about four seconds for final count-up values (20+, 4, 3,500+, 3×). Compare role bullets across all three resume sources. Recheck PDF page count and extracted text after exporting.
+
+## Asset caching
+
+Portfolio pages reference styles.css, data.js, and app.js with content-hash query versions. After changing any shared asset, update its version in all six portfolio pages to the first ten characters of that file’s SHA-256 hash. This prevents a new HTML layout from loading an older cached stylesheet or resume data. Query versions work on file:// and GitHub Pages without a build step.
