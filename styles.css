@@ -2016,3 +2016,7 @@ input[type="range"].hairline-range::-moz-range-thumb {
 .impact-arrow:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
 @media (max-width:600px) { .impact-carousel { grid-template-columns:32px minmax(0,1fr) 32px; gap:.4rem; } .impact-arrow { width:32px; height:32px; font-size:1.1rem; } .impact-card { padding:1.15rem; } }
 @media print { .impact-carousel { display:block; } }
+
+.experience-tabs:not([hidden]) { display:flex; flex-wrap:wrap; gap:1.5rem; border-bottom:1px solid var(--rule); margin-bottom:2rem; }
+.experience-panel[hidden] { display:none; }
+@media print { .experience-panel[hidden] { display:block !important; } }
