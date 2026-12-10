@@ -2020,3 +2020,10 @@ input[type="range"].hairline-range::-moz-range-thumb {
 .experience-tabs:not([hidden]) { display:flex; flex-wrap:wrap; gap:1.5rem; border-bottom:1px solid var(--rule); margin-bottom:2rem; }
 .experience-panel[hidden] { display:none; }
 @media print { .experience-panel[hidden] { display:block !important; } }
+
+.capability-tabs:not([hidden]) { display:flex; flex-wrap:wrap; gap:.25rem 1.4rem; border-bottom:1px solid var(--rule); margin-bottom:1.75rem; }
+.capability-panel[hidden] { display:none; }
+.scope-items { list-style:decimal-leading-zero; padding-left:2.6rem; margin:1.5rem 0; }
+.scope-items li { padding:.9rem .7rem; border-bottom:1px solid var(--rule); line-height:1.5; }
+.scope-items li::marker { font-family:var(--font-mono); color:var(--accent); font-size:.8rem; }
+@media print { .capability-panel[hidden] { display:block !important; } }

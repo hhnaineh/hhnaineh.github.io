@@ -361,17 +361,12 @@
   function initScopeAndCredentials() {
     const scopeEl = $("#scopeMatrix");
     if (scopeEl) {
-      scopeEl.innerHTML = DATA.competencies.map((c) => `
-        <article class="scope-quad">
-          <div class="scope-quad-top">
-            <h3>${esc(c.category)}</h3>
-            <span class="ledger-idx">${esc(c.index)}</span>
-          </div>
-          <span class="scope-proof">${esc(c.proof)}</span>
-          <div class="inline-terms">
-            ${c.skills.map((s) => `<span>${esc(s)}</span>`).join("")}
-          </div>
-        </article>
+      scopeEl.innerHTML = `<div class="capability-tabs no-print" role="tablist" aria-label="Executive scope categories" hidden>${DATA.competencies.map((c, index) => `
+        <button type="button" class="profile-tab" role="tab" id="tab-scope-${index}" aria-controls="scope-${index}" aria-selected="false" tabindex="-1">${esc(c.category)}</button>`).join("")}</div>` + DATA.competencies.map((c, index) => `
+        <section class="capability-panel" id="scope-${index}" role="tabpanel" aria-labelledby="tab-scope-${index}" tabindex="0">
+          <h3>${esc(c.category)}</h3>
+          <ol class="scope-items">${c.skills.map(skill => `<li>${esc(skill)}</li>`).join("")}</ol>
+        </section>
       `).join("");
     }
 
@@ -379,28 +374,28 @@
     if (credEl) {
       const edu = DATA.credentials.education;
       credEl.innerHTML = `
-        <div class="cred-col">
+        <section class="cred-col capability-panel" id="education-languages" role="tabpanel" aria-labelledby="tab-education-languages" tabindex="0">
           <h3>Education &amp; Languages</h3>
           <ul class="cred-list">
             <li><strong>${esc(edu.degree)}</strong><span>${esc(edu.minor)} · ${esc(edu.institution)}</span></li>
             <li><strong>Bilingual Fluency</strong><span>${esc(DATA.config.languages)}</span></li>
           </ul>
-        </div>
-        <div class="cred-col">
+        </section>
+        <section class="cred-col capability-panel" id="certifications-workshops" role="tabpanel" aria-labelledby="tab-certifications-workshops" tabindex="0">
           <h3>Certifications &amp; Workshops</h3>
           <ul class="cred-list">
             ${DATA.credentials.certifications.map((c) => `
               <li><strong>${esc(c.title)}</strong><span>${esc(c.issuer)} · ${esc(c.year)}</span></li>
             `).join("")}
           </ul>
-        </div>
-        <div class="cred-col">
+        </section>
+        <section class="cred-col capability-panel" id="enterprise-tooling" role="tabpanel" aria-labelledby="tab-enterprise-tooling" tabindex="0">
           <h3>Enterprise Systems &amp; Tooling</h3>
           <ul class="cred-list">
             <li><strong>Platforms &amp; Databases</strong><span>${esc(DATA.credentials.technical.slice(0, 4).join(" · "))}</span></li>
             <li><strong>Governance &amp; Control</strong><span>${esc(DATA.credentials.technical.slice(4).join(" · "))}</span></li>
           </ul>
-        </div>
+        </section>
       `;
     }
   }
@@ -1125,6 +1120,38 @@
     els.forEach((e) => io.observe(e));
   }
 
+  function initCapabilityTabs() {
+    $$("[data-tab-group]").forEach(group => {
+      const list = group.querySelector(":scope > [role=tablist]");
+      if (!list) return;
+      const tabs = $$("[role=tab]", list);
+      const activate = (tab, focus = false) => {
+        tabs.forEach(item => {
+          const selected = item === tab;
+          item.setAttribute("aria-selected", String(selected));
+          item.tabIndex = selected ? 0 : -1;
+          document.getElementById(item.getAttribute("aria-controls")).hidden = !selected;
+        });
+        if (focus) tab.focus();
+      };
+      tabs.forEach((tab, index) => {
+        tab.addEventListener("click", () => activate(tab));
+        tab.addEventListener("keydown", event => {
+          let next;
+          if (event.key === "ArrowRight") next = (index + 1) % tabs.length;
+          if (event.key === "ArrowLeft") next = (index + tabs.length - 1) % tabs.length;
+          if (event.key === "Home") next = 0;
+          if (event.key === "End") next = tabs.length - 1;
+          if (next === undefined) return;
+          event.preventDefault();
+          activate(tabs[next], true);
+        });
+      });
+      list.hidden = false;
+      activate(tabs[0]);
+    });
+  }
+
   function initExperienceTabs() {
     const list = $(".experience-tabs");
     if (!list) return;
@@ -1201,6 +1228,7 @@
   initWriting();
   initContact();
   initReveals();
+  initCapabilityTabs();
   initExperienceTabs();
   initProfileTabs();
 })();
