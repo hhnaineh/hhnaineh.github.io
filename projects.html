@@ -1,1 +1,85 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Projects | HR Portfolio</title><link rel="stylesheet" href="assets/style.css"></head><body><header><div class="wrap top"><a class="brand" href="index.html">Hasan Hnaineh<small>People · Strategy · Systems</small></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="profile.html">Profile & CV</a><a href="ideas.html">HR Ideas</a><a href="lab.html">HR Lab</a><a href="projects.html" aria-current="page">Projects</a><a href="contact.html">Contact</a></nav></div></header><main class="wrap"><span class="eyebrow">Selected work</span><h1>Projects &amp; Case Studies</h1><p>Experience-based project themes from my career. Detailed evidence, screenshots and case studies can be added after review.</p><div class="grid"><article class="panel"><span class="tag">HR systems</span><h3>HR &amp; payroll digitalization</h3><p>Designed and deployed custom HR and payroll systems using Excel, Access and Oracle HR to reduce manual work and improve reporting accuracy.</p></article><article class="panel"><span class="tag">Quality management</span><h3>ISO 9001:2015 implementation</h3><p>Implemented and maintained quality management across multiple affiliates; coordinated audits and compliance training.</p></article><article class="panel"><span class="tag">Organizational development</span><h3>HR department establishment</h3><p>Built HR and administration functions at three organizations, including structures, policy frameworks and workforce planning tools.</p></article><article class="panel"><span class="tag">Illustrative demo</span><h3>HR policies and processes</h3><p>Explore an example of structured HR approval governance.</p><a href="lab.html">Try the workflow →</a></article></div></main><footer><div class="wrap">Hasan Hnaineh · Professional portfolio</div></footer></body></html>
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects &amp; Architectures — Hasan Hnaineh</title>
+  <meta name="description" content="Enterprise governance frameworks, Living ISO 9001 QMS redesign, greenfield HR build-outs, and ERP digitalization monographs by Hasan Hnaineh." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230E4F44'/%3E%3Ctext x='50' y='66' font-size='44' text-anchor='middle' fill='%23F5F2EB' font-family='Georgia,serif'%3EHH%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="projects">
+  <a href="#main-content" class="sr-only">Skip to main content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="index.html" class="brand" aria-label="Hasan Hnaineh Home">
+        <span class="brand-name">Hasan Hnaineh</span>
+        <span class="brand-sep" aria-hidden="true">/</span>
+        <span class="brand-loc">Beirut · GCC</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+        <a href="index.html">Overview</a>
+        <a href="profile.html">Profile &amp; CV</a>
+        <a href="projects.html" class="active" aria-current="page">Projects</a>
+        <a href="lab.html">Lab</a>
+        <a href="writing.html">Writing</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="header-cv-link no-print" id="printCvBtn" type="button">PDF CV</button>
+        <button class="icon-btn no-print" id="themeToggle" type="button" aria-label="Toggle color theme">
+          <span id="themeIcon" aria-hidden="true"></span>
+        </button>
+        <button class="icon-btn mobile-menu-btn no-print" id="mobileMenuBtn" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-masthead">
+      <div class="wrap masthead-top">
+        <div>
+          <span class="kicker">Signature Work · 5 Case Monographs</span>
+          <h1>Governance Architectures &amp; Field Deployments</h1>
+          <p class="lead">Clean-sheet enterprise frameworks currently in active design alongside proven HR department build-outs, ISO 9001:2015 cycles, and digitalization programs.</p>
+        </div>
+        <a href="lab.html" class="btn btn-primary">Test Live Prototypes →</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="filter-tabs" id="projectFilters" role="group" aria-label="Filter case studies">
+          <button type="button" class="filter-tab active" data-filter="all">All Monographs (5)</button>
+          <button type="button" class="filter-tab" data-filter="active">Active Architectures (2)</button>
+          <button type="button" class="filter-tab" data-filter="proven">Proven Deployments (3)</button>
+        </div>
+
+        <div id="caseList"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><strong style="color:var(--ink);">Hasan Hnaineh</strong> · Beirut, Lebanon · Arabic &amp; English</div>
+      <div class="mono" style="font-size:0.74rem;">
+        <a href="lab.html">Next: Governance Lab Interactive Prototypes →</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

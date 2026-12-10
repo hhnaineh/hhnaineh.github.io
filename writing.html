@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Writing &amp; Notes — Hasan Hnaineh</title>
+  <meta name="description" content="Essays and field notes on organizational governance, living ISO 9001 quality systems, centralized approval engines, and regional HR leadership by Hasan Hnaineh." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230E4F44'/%3E%3Ctext x='50' y='66' font-size='44' text-anchor='middle' fill='%23F5F2EB' font-family='Georgia,serif'%3EHH%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="writing">
+  <a href="#main-content" class="sr-only">Skip to main content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="index.html" class="brand" aria-label="Hasan Hnaineh Home">
+        <span class="brand-name">Hasan Hnaineh</span>
+        <span class="brand-sep" aria-hidden="true">/</span>
+        <span class="brand-loc">Beirut · GCC</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+        <a href="index.html">Overview</a>
+        <a href="profile.html">Profile &amp; CV</a>
+        <a href="projects.html">Projects</a>
+        <a href="lab.html">Lab</a>
+        <a href="writing.html" class="active" aria-current="page">Writing</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="header-cv-link no-print" id="printCvBtn" type="button">PDF CV</button>
+        <button class="icon-btn no-print" id="themeToggle" type="button" aria-label="Toggle color theme">
+          <span id="themeIcon" aria-hidden="true"></span>
+        </button>
+        <button class="icon-btn mobile-menu-btn no-print" id="mobileMenuBtn" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-masthead">
+      <div class="wrap masthead-top">
+        <div>
+          <span class="kicker">Reading Room · Frameworks &amp; Field Notes</span>
+          <h1>Essays &amp; Governance Notes</h1>
+          <p class="lead">Concise notes on turning ISO policies into employee training, centralizing approval governance, and building HR from zero across the Levant and GCC.</p>
+        </div>
+        <button type="button" class="btn" id="openDraftStudioBtn">+ Author Draft Studio</button>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="filter-tabs" id="writingFilters" role="group" aria-label="Filter essays">
+          <button type="button" class="filter-tab active" data-filter="all">All Notes</button>
+          <button type="button" class="filter-tab" data-filter="Quality & Governance">Quality &amp; Governance</button>
+          <button type="button" class="filter-tab" data-filter="HR Systems Architecture">HR Systems</button>
+          <button type="button" class="filter-tab" data-filter="Workforce Planning">Workforce Planning</button>
+          <button type="button" class="filter-tab" data-filter="Regional HR Leadership">Regional HR</button>
+          <button type="button" class="filter-tab" data-filter="drafts">Local Drafts</button>
+        </div>
+
+        <div class="ledger" id="essaysLedger"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><strong style="color:var(--ink);">Hasan Hnaineh</strong> · Beirut, Lebanon · Arabic &amp; English</div>
+      <div class="mono" style="font-size:0.74rem;">
+        <a href="contact.html">Next: Discuss an Idea or Mandate →</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Essay Reading Sheet -->
+  <div class="modal-backdrop" id="essayModal" role="dialog" aria-modal="true" aria-labelledby="essayModalTitle">
+    <div class="modal-sheet">
+      <div class="sheet-top">
+        <span class="mono" style="font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);">Reading Sheet</span>
+        <button type="button" class="icon-btn" id="closeEssayModal" aria-label="Close reader">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="essay-prose" id="essayModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Private Author Draft Studio -->
+  <div class="modal-backdrop" id="draftModal" role="dialog" aria-modal="true" aria-labelledby="draftModalTitle">
+    <div class="modal-sheet">
+      <div class="sheet-top">
+        <span class="mono" style="font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--brass);">Private Author Draft Studio</span>
+        <button type="button" class="icon-btn" id="closeDraftModal" aria-label="Close draft studio">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <h2 id="draftModalTitle" class="serif" style="font-size:2.1rem;font-weight:400;margin:0 0 0.5rem;">Draft New Governance Note</h2>
+      <p style="color:var(--muted);font-size:0.88rem;margin:0 0 1.65rem;">
+        Drafts stay private in this browser. Export anytime as JSON or Markdown to publish permanently via <code>data.js</code>.
+      </p>
+
+      <div class="field">
+        <label class="field-head" for="draftTitle"><span>Title</span></label>
+        <input id="draftTitle" class="input-clean" maxlength="160" placeholder="e.g. Designing a Cross-Affiliate Delegation Matrix" />
+      </div>
+      <div class="field">
+        <label class="field-head" for="draftCategory"><span>Category</span></label>
+        <select id="draftCategory" class="select-clean">
+          <option>Quality &amp; Governance</option>
+          <option>HR Systems Architecture</option>
+          <option>Workforce Planning</option>
+          <option>Regional HR Leadership</option>
+        </select>
+      </div>
+      <div class="field">
+        <label class="field-head" for="draftContent"><span>Article Body</span></label>
+        <textarea id="draftContent" class="textarea-clean" maxlength="15000" placeholder="Outline the governance problem, structural architecture, and operational impact..."></textarea>
+      </div>
+      <div class="action-bar" style="margin-bottom:2rem;">
+        <button type="button" class="btn btn-primary btn-sm" id="saveDraftBtn">Save Local Draft</button>
+        <button type="button" class="btn btn-sm" id="exportDraftsJsonBtn">Export JSON</button>
+        <button type="button" class="btn btn-sm" id="exportDraftsMdBtn">Export Markdown</button>
+        <button type="button" class="btn btn-sm" id="cancelDraftEditBtn" hidden>Cancel Edit</button>
+      </div>
+      <div id="savedDraftsList"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

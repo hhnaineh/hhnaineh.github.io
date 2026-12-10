@@ -1,1 +1,274 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HR Management Lab | HR Portfolio</title><link rel="stylesheet" href="assets/style.css"></head><body><header><div class="wrap top"><a class="brand" href="index.html">Hasan Hnaineh<small>People · Strategy · Systems</small></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="profile.html">Profile & CV</a><a href="ideas.html">HR Ideas</a><a href="lab.html" aria-current="page">HR Lab</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></nav></div></header><main class="wrap"><span class="eyebrow">Interactive concepts</span><h1>HR Management Lab</h1><p>Demonstrate your ideas through practical, interactive models. These are educational prototypes, not operational HR systems.</p><div class="grid"><section class="panel"><span class="tag">Workflow simulation</span><h2>Leave application</h2><p>Illustrative route: employee submits, manager reviews, HR validates, and decision is recorded. No real requests are submitted.</p><div id="steps" class="steps"></div><p id="status" role="status"></p><div class="row"><button id="next">Submit request</button><button id="reject" class="secondary" hidden>Reject</button><button id="return" class="secondary" hidden>Return for revision</button><button id="reset" class="secondary">Reset</button></div></section><section class="panel"><span class="tag">People analytics</span><h2>Turnover calculator</h2><label for="start">Headcount at start of period</label><input type="number" id="start" min="0" step="1" value="100"><label for="end">Headcount at end of period</label><input type="number" id="end" min="0" step="1" value="110"><label for="left">Employees who left during period</label><input type="number" id="left" min="0" step="1" value="8"><p class="result" id="result" aria-live="polite"></p><p class="muted">Formula: departures ÷ average of opening and closing headcount × 100. Use a consistent reporting period.</p></section></div><script src="assets/lab.js"></script></main><footer><div class="wrap">Hasan Hnaineh · Professional portfolio</div></footer></body></html>
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Governance Lab — Hasan Hnaineh</title>
+  <meta name="description" content="Interactive executive prototypes by Hasan Hnaineh: Centralized Action Control Engine, Living QMS & Workload Balancer, and Retention Economics." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230E4F44'/%3E%3Ctext x='50' y='66' font-size='44' text-anchor='middle' fill='%23F5F2EB' font-family='Georgia,serif'%3EHH%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="lab">
+  <a href="#main-content" class="sr-only">Skip to main content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="index.html" class="brand" aria-label="Hasan Hnaineh Home">
+        <span class="brand-name">Hasan Hnaineh</span>
+        <span class="brand-sep" aria-hidden="true">/</span>
+        <span class="brand-loc">Beirut · GCC</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+        <a href="index.html">Overview</a>
+        <a href="profile.html">Profile &amp; CV</a>
+        <a href="projects.html">Projects</a>
+        <a href="lab.html" class="active" aria-current="page">Lab</a>
+        <a href="writing.html">Writing</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="header-cv-link no-print" id="printCvBtn" type="button">PDF CV</button>
+        <button class="icon-btn no-print" id="themeToggle" type="button" aria-label="Toggle color theme">
+          <span id="themeIcon" aria-hidden="true"></span>
+        </button>
+        <button class="icon-btn mobile-menu-btn no-print" id="mobileMenuBtn" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-masthead">
+      <div class="wrap masthead-top">
+        <div>
+          <span class="kicker">Interactive Workbench · 3 Models</span>
+          <h1>HR Governance &amp; Workforce Lab</h1>
+          <p class="lead">Working executive simulations translating centralized approval governance, living ISO 9001 quality cascades, and retention economics into interactive models.</p>
+        </div>
+        <a href="writing.html" class="btn">Read Accompanying Essays →</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="lab-nav" role="tablist" aria-label="Lab simulations">
+          <button type="button" class="lab-tab active" role="tab" aria-selected="true" data-lab="lab-governance">
+            <span>01</span> Action Control Engine
+          </button>
+          <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab="lab-qms">
+            <span>02</span> Living QMS &amp; Workload
+          </button>
+          <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab="lab-analytics">
+            <span>03</span> Retention Economics
+          </button>
+        </div>
+
+        <!-- LAB 01: Centralized Action Control Engine -->
+        <div class="lab-panel active" id="lab-governance" role="tabpanel">
+          <div class="lab-intro-bar">
+            <div>
+              <h2>One Approval Engine, Many Business Processes</h2>
+              <p>Switch processes, cross policy thresholds, toggle automatic Out-of-Office delegation, and inspect the immutable governance audit ledger.</p>
+            </div>
+            <span class="mono" style="font-size:0.74rem;color:var(--accent);" id="govPolicyRef">POL-ATT-2026 v3.2</span>
+          </div>
+
+          <div class="lab-workspace">
+            <div>
+              <div class="two-col">
+                <div class="field">
+                  <label class="field-head" for="govProcessSelect"><span>Business Process</span></label>
+                  <select id="govProcessSelect" class="select-clean">
+                    <option value="leave">Annual Leave Request</option>
+                    <option value="headcount">Headcount Requisition</option>
+                    <option value="exception">Policy Exception / Override</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label class="field-head" for="govEntitySelect"><span>Affiliate / Entity</span></label>
+                  <select id="govEntitySelect" class="select-clean">
+                    <option value="PlastiLab · Beirut">PlastiLab · Beirut</option>
+                    <option value="Araco Group HQ · Beirut">Araco Group HQ · Beirut</option>
+                    <option value="GCC Operations · Dubai">GCC Operations · Dubai</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label class="field-head" for="govParamRange">
+                  <span id="govParamLabel">Requested Duration (Working Days)</span>
+                  <output id="govParamValue">12</output>
+                </label>
+                <input type="range" id="govParamRange" class="hairline-range" min="1" max="21" value="12" />
+                <span class="field-hint" id="govThresholdNote"></span>
+              </div>
+
+              <label class="switch-row">
+                <span><strong>Line Manager Out of Office</strong> — trigger automatic delegation rule</span>
+                <input type="checkbox" id="govDelegateToggle" class="switch-input" />
+              </label>
+
+              <div class="pipeline-rail" id="govPipeline" aria-live="polite"></div>
+
+              <div class="status-readout" id="govStatusBanner"></div>
+
+              <div class="action-bar">
+                <button type="button" class="btn btn-primary btn-sm" id="govAdvanceBtn">Submit to Control Engine</button>
+                <button type="button" class="btn btn-sm" id="govReturnBtn" hidden>Return for Revision</button>
+                <button type="button" class="btn btn-sm" id="govRejectBtn" hidden>Reject</button>
+                <button type="button" class="btn btn-sm" id="govSlaBtn" hidden>Simulate SLA Escalation</button>
+                <button type="button" class="btn btn-sm" id="govResetBtn">Reset</button>
+              </div>
+            </div>
+
+            <div class="ledger-terminal" aria-live="polite">
+              <div class="terminal-head">
+                <span>Immutable Audit Ledger</span>
+                <span id="govLedgerCode">GOV-HR-014</span>
+              </div>
+              <div class="terminal-stream" id="govAuditLog"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- LAB 02: Living QMS & Workload Analyzer -->
+        <div class="lab-panel" id="lab-qms" role="tabpanel">
+          <div class="lab-intro-bar">
+            <div>
+              <h2>Living QMS Cascade &amp; Position Capacity</h2>
+              <p>Observe how group policies propagate across regional affiliates with formal decision logs, and how procedure task weights measure workload before hiring.</p>
+            </div>
+            <span class="mono" style="font-size:0.74rem;color:var(--brass);">ISO 9001:2015 MODEL</span>
+          </div>
+
+          <div class="lab-workspace">
+            <div>
+              <div class="sub-label">
+                <strong>A. Affiliate Policy Propagation</strong>
+                <span id="qmsComplianceSummary">87% Acknowledged</span>
+              </div>
+              <div id="qmsAffiliatesContainer"></div>
+            </div>
+
+            <div>
+              <div class="sub-label">
+                <strong>B. Procedure-Linked Position Load</strong>
+                <span>40h Standard Week</span>
+              </div>
+
+              <div class="capacity-header">
+                <span class="mono" style="font-size:0.72rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--muted);">Weighted Utilization</span>
+                <strong class="capacity-num" id="workloadPercent">115%</strong>
+              </div>
+              <div class="capacity-track">
+                <div class="capacity-bar" id="workloadBar" style="width:100%;"></div>
+              </div>
+              <div class="capacity-verdict" id="workloadVerdict"></div>
+
+              <div id="workloadTasksList"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- LAB 03: Retention & Replacement Cost Model -->
+        <div class="lab-panel" id="lab-analytics" role="tabpanel">
+          <div class="lab-intro-bar">
+            <div>
+              <h2>Retention &amp; Replacement Cost Intelligence</h2>
+              <p>Translate workforce departures into annualized turnover, retention stability, and executive replacement cost exposure.</p>
+            </div>
+            <span class="mono" style="font-size:0.74rem;color:var(--muted);">PEOPLE ANALYTICS</span>
+          </div>
+
+          <div class="lab-workspace">
+            <div>
+              <div class="field">
+                <label class="field-head" for="anStart"><span>Opening Headcount</span><output id="anStartVal">320</output></label>
+                <input type="range" id="anStart" class="hairline-range" min="20" max="2000" step="10" value="320" />
+              </div>
+              <div class="field">
+                <label class="field-head" for="anEnd"><span>Closing Headcount</span><output id="anEndVal">350</output></label>
+                <input type="range" id="anEnd" class="hairline-range" min="20" max="2000" step="10" value="350" />
+              </div>
+              <div class="field">
+                <label class="field-head" for="anVol"><span>Voluntary Departures</span><output id="anVolVal">26</output></label>
+                <input type="range" id="anVol" class="hairline-range" min="0" max="250" step="1" value="26" />
+              </div>
+              <div class="field">
+                <label class="field-head" for="anInvol"><span>Involuntary Departures</span><output id="anInvolVal">9</output></label>
+                <input type="range" id="anInvol" class="hairline-range" min="0" max="150" step="1" value="9" />
+              </div>
+              <div class="two-col">
+                <div class="field">
+                  <label class="field-head" for="anSalary"><span>Avg. Monthly Salary ($)</span></label>
+                  <input type="number" id="anSalary" class="input-clean" min="300" max="25000" step="100" value="1800" />
+                </div>
+                <div class="field">
+                  <label class="field-head" for="anMult"><span>Replacement Factor</span></label>
+                  <select id="anMult" class="select-clean">
+                    <option value="0.5">0.5× Annual · Plant</option>
+                    <option value="0.75" selected>0.75× Annual · Blended</option>
+                    <option value="1.25">1.25× Annual · Specialist</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div class="ring-panel">
+                <svg width="114" height="114" viewBox="0 0 120 120" aria-hidden="true">
+                  <circle cx="60" cy="60" r="46" fill="none" stroke="var(--rule)" stroke-width="6" />
+                  <circle id="anDonutArc" cx="60" cy="60" r="46" fill="none" stroke="var(--accent)" stroke-width="6"
+                          stroke-dasharray="289" stroke-dashoffset="30" stroke-linecap="butt"
+                          transform="rotate(-90 60 60)" style="transition:stroke-dashoffset 0.4s ease, stroke 0.3s ease;" />
+                  <text x="60" y="57" text-anchor="middle" fill="var(--ink)" font-family="Instrument Serif, serif" font-size="25" id="anDonutText">89.6%</text>
+                  <text x="60" y="74" text-anchor="middle" fill="var(--muted)" font-family="JetBrains Mono, monospace" font-size="8">RETENTION</text>
+                </svg>
+                <div>
+                  <span class="mono" style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--muted);">Average Headcount</span>
+                  <div class="serif" style="font-size:2.35rem;line-height:1.05;" id="anAvgHeadcount">335</div>
+                  <div class="mono" style="font-size:0.74rem;color:var(--muted);margin-top:0.35rem;" id="anSplitText">74% Voluntary · 26% Involuntary</div>
+                </div>
+              </div>
+
+              <div class="kpi-pair">
+                <div class="kpi-stat">
+                  <span>Turnover Rate</span>
+                  <strong id="anRate">10.4%</strong>
+                </div>
+                <div class="kpi-stat">
+                  <span>Replacement Exposure</span>
+                  <strong id="anCost">$567,000</strong>
+                </div>
+              </div>
+
+              <div class="advisory-note" id="anDiagnostic"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><strong style="color:var(--ink);">Hasan Hnaineh</strong> · Beirut, Lebanon · Arabic &amp; English</div>
+      <div class="mono" style="font-size:0.74rem;">
+        <a href="writing.html">Next: Essays &amp; Governance Notes →</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
