@@ -2006,3 +2006,13 @@ input[type="range"].hairline-range::-moz-range-thumb {
 .impact-card p { color:var(--ink-2); line-height:1.65; margin:0; }
 .impact-scope { margin-top:auto; padding-top:1rem; border-top:1px solid var(--rule); width:100%; font-family:var(--font-mono); font-size:.7rem; color:var(--muted); }
 @media print { .impact-cards { display:block; overflow:visible; } .impact-card { break-inside:avoid; margin-bottom:12pt; } }
+
+.impact-carousel { display:grid; grid-template-columns:44px minmax(0,1fr) 44px; align-items:center; gap:1rem; }
+.impact-carousel .impact-cards { padding:0; scrollbar-width:none; }
+.impact-carousel .impact-cards::-webkit-scrollbar { display:none; }
+.impact-arrow { width:44px; height:44px; border:1px solid var(--rule-strong); border-radius:50%; background:var(--bg-elev); color:var(--accent); font-size:1.4rem; cursor:pointer; }
+.impact-arrow:hover:not(:disabled) { border-color:var(--accent); background:var(--accent-soft); }
+.impact-arrow:disabled { opacity:.3; cursor:default; }
+.impact-arrow:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+@media (max-width:600px) { .impact-carousel { grid-template-columns:32px minmax(0,1fr) 32px; gap:.4rem; } .impact-arrow { width:32px; height:32px; font-size:1.1rem; } .impact-card { padding:1.15rem; } }
+@media print { .impact-carousel { display:block; } }

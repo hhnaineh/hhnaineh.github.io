@@ -208,6 +208,28 @@
           <span class="impact-scope">${esc(a.scope)}</span>
         </article>
       `).join("");
+      const previous = $("#impactPrevious");
+      const next = $("#impactNext");
+      const cards = $$(".impact-card", achEl);
+      const currentIndex = () => cards.reduce((best, card, index) =>
+        Math.abs(card.getBoundingClientRect().left - achEl.getBoundingClientRect().left) <
+        Math.abs(cards[best].getBoundingClientRect().left - achEl.getBoundingClientRect().left) ? index : best, 0);
+      const syncArrows = () => {
+        const index = currentIndex();
+        if (previous) previous.disabled = index === 0;
+        if (next) next.disabled = index === cards.length - 1;
+      };
+      const move = (step) => {
+        const card = cards[Math.max(0, Math.min(cards.length - 1, currentIndex() + step))];
+        const left = achEl.scrollLeft + card.getBoundingClientRect().left - achEl.getBoundingClientRect().left;
+        achEl.scrollTo({ left, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
+      };
+      previous?.addEventListener("click", () => move(-1));
+      next?.addEventListener("click", () => move(1));
+      achEl.addEventListener("scroll", syncArrows, { passive: true });
+      window.addEventListener("resize", syncArrows);
+      syncArrows();
+
     }
   }
 
