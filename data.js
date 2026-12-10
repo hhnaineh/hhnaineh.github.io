@@ -71,8 +71,8 @@ window.PORTFOLIO_DATA = {
   {
     "index": "05",
     "scope": "Workforce Intelligence",
-    "title": "HR Systems & Real-Time Workforce Visibility",
-    "text": "Biometric fingerprint systems, a group-wide MS Access HR database, Excel dashboards, and Oracle HR / Fixed Assets ERP experience."
+    "title": "HR Systems, Automation & Workforce Visibility",
+    "text": "Automated annual tax/NSSF reporting from a 1–2 month departmental process to under a day with zero errors; built Excel attendance/payroll systems and group-wide HR visibility tools."
   }
 ],
 
@@ -216,8 +216,9 @@ window.PORTFOLIO_DATA = {
       "Built HR and Quality functions from inception, establishing structures, procedures, and internal controls.",
       "Implemented biometric fingerprint attendance and a group-wide MS Access HR database for real-time workforce visibility across affiliates.",
       "Aligned policies, reporting responsibilities, and workforce planning across group entities.",
-      "Sustained uninterrupted ISO 9001:2015 certification through internal/external audits and compliance training.",
-      "Led recruitment, onboarding, learning, performance management, payroll governance, and employee relations."
+      "Used ISO 9001 certification to embed disciplined processes; became a certified internal auditor and sustained ISO 9001:2015 compliance through audits and training.",
+      "Led recruitment, onboarding, learning, performance management, payroll governance, and employee relations.",
+      "Built a SharePoint requisition system requiring project-manager approval and phase-level justification for every material request, closing a procurement visibility gap."
     ]
   },
   {
@@ -236,9 +237,9 @@ window.PORTFOLIO_DATA = {
     ],
     "summary": "Architected foundational HR governance, workforce planning tools, and employee policies for a scaling UAE operation.",
     "bullets": [
-      "Designed organizational structures, workforce planning models, and core employee policies across multiple growing departments.",
-      "Introduced a standardized Employee Handbook and consistent HR practices, raising accountability across business units.",
-      "Managed full-cycle recruitment, UAE visa processing, and strategic HR advisory for department heads."
+      "Restructured HR into functional sections covering payroll, recruitment/onboarding, employee relations, and visa/residency.",
+      "Introduced an Employee Handbook and workforce planning tools to clarify responsibilities across departments.",
+      "Brought visa/residency penalty fines to zero by fixing accountability for late submissions."
     ]
   },
   {
@@ -297,106 +298,168 @@ window.PORTFOLIO_DATA = {
     ],
     "summary": "Seven-year foundation spanning group HR administration, shift workforce operations, and Oracle ERP fixed-asset digitalization.",
     "bullets": [
-      "Supported 3,500+ employee enterprise operations through shift administration, payroll processing, hiring coordination, and HR reporting.",
-      "Digitized group fixed-asset inventories in Oracle ERP and established asset-tracking and reporting controls."
+      "Progressed from site administration for approximately 400 staff across three shifts to Group HR Officer in an approximately 3,500-employee group; built Excel attendance and payroll systems.",
+      "Automated annual tax/NSSF reporting, cutting a 1–2 month departmental process to under a day with zero errors.",
+      "Led reconciliation of approximately 10,000 finance records against approximately 4,000–5,000 physical assets, flagged non-existent assets for write-off, and became Oracle fixed-assets super-user.",
+      "Converted approximately 200,000–300,000 accounting records overnight to meet an executive-mandated ERP migration deadline."
     ]
   }
 ],
 
   caseStudies: [
-    {
-      id: "action-control",
-      number: "01",
-      status: "Active Architecture",
-      statusType: "active",
-      domain: "Enterprise Governance & ERP Design",
-      title: "Centralized Action Control & Governance Framework",
-      subtitle: "Separating approval orchestration, delegation, and auditability from fragmented department modules.",
-      problem: "Approval rules are usually buried inside separate HR and ERP modules. When reporting lines shift or managers travel, rules drift and auditors cannot reconstruct who authorized what under which policy version.",
-      approach: "Designed a clean-sheet, module-agnostic governance framework benchmarked against Tier-1 ERPs — governed by a phased charter with formal decision logs, delegation matrices, SLA escalation rules, and immutable audit trails, validated first on Leave Management.",
-      impact: "One reusable control plane enforcing separation of duties, predictable escalation, and complete audit evidence across leave, hiring, payroll, and policy exceptions.",
-      blueprint: [
-        { step: "Request Payload", note: "Leave, Requisition, Salary, Exception" },
-        { step: "Policy Engine", note: "Thresholds, Delegation, Conflict Check" },
-        { step: "Approval Gates", note: "Sequential / Parallel & SLA Watchdog" },
-        { step: "Audit Ledger", note: "Actor, Timestamp, Policy Version, Hash" }
-      ],
-      labLink: "lab-governance"
-    },
-    {
-      id: "qms-redesign",
-      number: "02",
-      status: "Active Architecture",
-      statusType: "active",
-      domain: "Quality Systems & Workforce Intelligence",
-      title: "Living QMS & Task-Weight Workforce Architecture",
-      subtitle: "Turning ISO 9001 manuals from auditor shelfware into active employee training, derived workflows, and objective capacity analytics.",
-      problem: "Conventional quality binders are opened only before audits. Affiliates silently deviate to match local laws, new hires rely on verbal folklore, and staffing requests are decided by persuasion instead of measured role load.",
-      approach: "Structured a connected hierarchy: Group Policy → Affiliate Governance (Approve / Adapt / Reject with logged rationale) → Role Procedures → Derived Workflows & Versioned Acknowledgments → Task-Weighted Job Descriptions.",
-      impact: "Documentation becomes onboarding material, compliance acknowledgment is provable per employee, and summed task weights expose overloaded or underloaded seats before new headcount is requested.",
-      blueprint: [
-        { step: "Group Policy", note: "Single concise standard" },
-        { step: "Affiliate Decision", note: "Approve · Adapt · Reject + Rationale" },
-        { step: "Procedure & Flow", note: "Written once, derived by role" },
-        { step: "Training & Load", note: "Acknowledgment + Task-Weight Index" }
-      ],
-      labLink: "lab-qms"
-    },
-    {
-      id: "greenfield-hr",
-      number: "03",
-      status: "Proven · 3 Organizations",
-      statusType: "proven",
-      domain: "Organizational Development · LB, UAE, KSA",
-      title: "Zero-to-One HR Department Architecture",
-      subtitle: "Standing up complete HR and administration functions for growing enterprises across three regional jurisdictions.",
-      problem: "Scaling operations in Lebanon, Dubai, and Jeddah lacked formal HR structures, standardized handbooks, and predictable compliance controls — leaving leadership trapped in day-to-day personnel firefighting.",
-      approach: "Built HR and administration ecosystems from scratch at Dar Alkhaleege (KSA), Al Wasit Group (UAE), and Araco & Affiliates (Lebanon): org structures, labor-compliant handbooks, workforce planning models, and operational cadence.",
-      impact: "Established durable institutional governance across departments and affiliates with clear accountability and far lower executive friction.",
-      blueprint: [
-        { step: "Baseline Audit", note: "Org gaps & labor-law exposure" },
-        { step: "Policy & Handbook", note: "Jurisdiction-aligned governance" },
-        { step: "Core Operations", note: "Payroll, hiring, ER & cadence" },
-        { step: "Institutional Scale", note: "Self-sustaining HR leadership" }
-      ]
-    },
-    {
-      id: "iso-certification",
-      number: "04",
-      status: "Proven · Multi-Site",
-      statusType: "proven",
-      domain: "ISO 9001:2015 Quality Governance",
-      title: "Multi-Affiliate ISO 9001:2015 Certification & Audit Cycles",
-      subtitle: "Sustaining uninterrupted certification across diverse multi-site affiliates.",
-      problem: "Group entities maintained uneven process discipline and recurring audit friction across sites.",
-      approach: "Led quality management as certified ISO 9001:2015 Internal Auditor — harmonizing procedures across affiliates, conducting preventive internal audits, coaching process owners, and closing corrective actions systematically.",
-      impact: "Maintained uninterrupted ISO 9001:2015 certification across multi-site operations while embedding compliance into everyday HR workflows.",
-      blueprint: [
-        { step: "Gap Assessment", note: "Multi-affiliate process review" },
-        { step: "Document Control", note: "Standardized SOPs & KPIs" },
-        { step: "Internal Audits", note: "Preventive reviews & CAPA" },
-        { step: "Certification", note: "Uninterrupted ISO 9001:2015" }
-      ]
-    },
-    {
-      id: "hr-digitalization",
-      number: "05",
-      status: "Proven · Multi-Site",
-      statusType: "proven",
-      domain: "HRIS, Payroll & ERP Systems",
-      title: "Pragmatic HR, Payroll & Fixed-Asset Digitalization",
-      subtitle: "Replacing fragile manual administration with custom-built relational tools and ERP controls.",
-      problem: "High-volume contracting sites and manufacturing operations suffered from manual attendance logs, slow payroll reconciliation, asset leakage, and reporting discrepancies.",
-      approach: "Designed and deployed custom relational HR/payroll databases in Microsoft Access, executive budgeting dashboards in Excel, and Oracle ERP fixed-asset registries — supported by hands-on staff training.",
-      impact: "Compressed processing cycles, cut recurring reporting errors, and delivered reliable management visibility without bloated software overhead.",
-      blueprint: [
-        { step: "Friction Audit", note: "Map manual handoffs & error sources" },
-        { step: "Relational Model", note: "Access · Oracle ERP · Excel" },
-        { step: "Control Checks", note: "Automated reconciliation rules" },
-        { step: "Adoption", note: "User training & executive dashboards" }
-      ]
-    }
-  ],
+  {
+    "id": "action-control",
+    "number": "01",
+    "status": "Active Architecture",
+    "statusType": "active",
+    "domain": "Enterprise Governance & ERP Design",
+    "title": "Centralized Action Control & Governance Framework",
+    "subtitle": "Separating approval orchestration, delegation, and auditability from fragmented department modules.",
+    "problem": "Approval rules are usually buried inside separate HR and ERP modules. When reporting lines shift or managers travel, rules drift and auditors cannot reconstruct who authorized what under which policy version.",
+    "approach": "Designed a clean-sheet, module-agnostic governance framework benchmarked against Tier-1 ERPs — governed by a phased charter with formal decision logs, delegation matrices, SLA escalation rules, and immutable audit trails, validated first on Leave Management.",
+    "impact": "One reusable control plane enforcing separation of duties, predictable escalation, and complete audit evidence across leave, hiring, payroll, and policy exceptions.",
+    "blueprint": [
+      {
+        "step": "Request Payload",
+        "note": "Leave, Requisition, Salary, Exception"
+      },
+      {
+        "step": "Policy Engine",
+        "note": "Thresholds, Delegation, Conflict Check"
+      },
+      {
+        "step": "Approval Gates",
+        "note": "Sequential / Parallel & SLA Watchdog"
+      },
+      {
+        "step": "Audit Ledger",
+        "note": "Actor, Timestamp, Policy Version, Hash"
+      }
+    ],
+    "labLink": "lab-governance"
+  },
+  {
+    "id": "qms-redesign",
+    "number": "02",
+    "status": "Active Architecture",
+    "statusType": "active",
+    "domain": "Quality Systems & Workforce Intelligence",
+    "title": "Living QMS & Task-Weight Workforce Architecture",
+    "subtitle": "Turning ISO 9001 manuals from auditor shelfware into active employee training, derived workflows, and objective capacity analytics.",
+    "problem": "Conventional quality binders are opened only before audits. Affiliates silently deviate to match local laws, new hires rely on verbal folklore, and staffing requests are decided by persuasion instead of measured role load.",
+    "approach": "Structured a connected hierarchy: Group Policy → Affiliate Governance (Approve / Adapt / Reject with logged rationale) → Role Procedures → Derived Workflows & Versioned Acknowledgments → Task-Weighted Job Descriptions.",
+    "impact": "Documentation becomes onboarding material, compliance acknowledgment is provable per employee, and summed task weights expose overloaded or underloaded seats before new headcount is requested.",
+    "blueprint": [
+      {
+        "step": "Group Policy",
+        "note": "Single concise standard"
+      },
+      {
+        "step": "Affiliate Decision",
+        "note": "Approve · Adapt · Reject + Rationale"
+      },
+      {
+        "step": "Procedure & Flow",
+        "note": "Written once, derived by role"
+      },
+      {
+        "step": "Training & Load",
+        "note": "Acknowledgment + Task-Weight Index"
+      }
+    ],
+    "labLink": "lab-qms"
+  },
+  {
+    "id": "greenfield-hr",
+    "number": "03",
+    "status": "Proven · 3 Organizations",
+    "statusType": "proven",
+    "domain": "Organizational Development · LB, UAE, KSA",
+    "title": "Zero-to-One HR Department Architecture",
+    "subtitle": "Standing up complete HR and administration functions for growing enterprises across three regional jurisdictions.",
+    "problem": "Scaling operations in Lebanon, Dubai, and Jeddah lacked formal HR structures, standardized handbooks, and predictable compliance controls — leaving leadership trapped in day-to-day personnel firefighting.",
+    "approach": "Built HR and administration ecosystems from scratch at Dar Alkhaleege (KSA), Al Wasit Group (UAE), and Araco & Affiliates (Lebanon): org structures, labor-compliant handbooks, workforce planning models, and operational cadence.",
+    "impact": "Established durable institutional governance across departments and affiliates with clear accountability and far lower executive friction.",
+    "blueprint": [
+      {
+        "step": "Baseline Audit",
+        "note": "Org gaps & labor-law exposure"
+      },
+      {
+        "step": "Policy & Handbook",
+        "note": "Jurisdiction-aligned governance"
+      },
+      {
+        "step": "Core Operations",
+        "note": "Payroll, hiring, ER & cadence"
+      },
+      {
+        "step": "Institutional Scale",
+        "note": "Self-sustaining HR leadership"
+      }
+    ]
+  },
+  {
+    "id": "iso-certification",
+    "number": "04",
+    "status": "Proven · Multi-Site",
+    "statusType": "proven",
+    "domain": "ISO 9001:2015 Quality Governance",
+    "title": "Multi-Affiliate ISO 9001:2015 Certification & Audit Cycles",
+    "subtitle": "Sustaining uninterrupted certification across diverse multi-site affiliates.",
+    "problem": "Group entities maintained uneven process discipline and recurring audit friction across sites.",
+    "approach": "Used ISO 9001 certification to impose disciplined processes at Araco and became a certified internal auditor, supporting internal/external audit cycles and compliance training.",
+    "impact": "Maintained uninterrupted ISO 9001:2015 certification across multi-site operations while embedding compliance into everyday HR workflows.",
+    "blueprint": [
+      {
+        "step": "Gap Assessment",
+        "note": "Multi-affiliate process review"
+      },
+      {
+        "step": "Document Control",
+        "note": "Standardized SOPs & KPIs"
+      },
+      {
+        "step": "Internal Audits",
+        "note": "Preventive reviews & CAPA"
+      },
+      {
+        "step": "Certification",
+        "note": "Uninterrupted ISO 9001:2015"
+      }
+    ]
+  },
+  {
+    "id": "hr-digitalization",
+    "number": "05",
+    "status": "Proven · Multi-Site",
+    "statusType": "proven",
+    "domain": "HRIS, Payroll & ERP Systems",
+    "title": "Pragmatic HR, Payroll & Fixed-Asset Digitalization",
+    "subtitle": "Replacing fragile manual administration with custom-built relational tools and ERP controls.",
+    "problem": "High-volume contracting sites and manufacturing operations suffered from manual attendance logs, slow payroll reconciliation, asset leakage, and reporting discrepancies.",
+    "approach": "Built Excel attendance and payroll systems and automated annual reporting at Averda; implemented biometric attendance and a group-wide MS Access HR system at Araco; reconciled finance and physical-asset records and became Oracle fixed-assets super-user.",
+    "impact": "Automated annual tax/NSSF reporting from a 1–2 month departmental process to under a day with zero errors. Reconciled approximately 10,000 finance records against approximately 4,000–5,000 physical assets and flagged non-existent assets for write-off.",
+    "blueprint": [
+      {
+        "step": "Friction Audit",
+        "note": "Map manual handoffs & error sources"
+      },
+      {
+        "step": "Relational Model",
+        "note": "Access · Oracle ERP · Excel"
+      },
+      {
+        "step": "Control Checks",
+        "note": "Automated reconciliation rules"
+      },
+      {
+        "step": "Adoption",
+        "note": "User training & executive dashboards"
+      }
+    ]
+  }
+],
 
   essays: [
     {

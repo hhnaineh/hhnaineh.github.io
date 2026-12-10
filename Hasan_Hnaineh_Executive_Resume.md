@@ -16,7 +16,7 @@ Senior HR and administration leader with 20+ years across Lebanon, UAE, Qatar, a
 - **Multi-Affiliate Governance & Standardization:** 13-year progressive mandate at Araco and Affiliates aligning policies and accountability across entities.
 - **Uninterrupted ISO 9001:2015 Certification:** Multi-site implementation, internal and external audits, and compliance training.
 - **Operations-Linked Workforce Productivity:** Partnered with manufacturing operations at PlastiLab to define staffing models and output per employee per hour KPIs to flag shortfalls early.
-- **HR Systems & Real-Time Workforce Visibility:** Biometric fingerprint systems, a group-wide MS Access HR database, Excel dashboards, and Oracle HR / Fixed Assets ERP experience.
+- **HR Systems, Automation & Workforce Visibility:** Automated annual tax/NSSF reporting from a 1–2 month departmental process to under a day with zero errors; built Excel attendance/payroll systems and group-wide HR visibility tools.
 
 ## Core Competencies
 
@@ -46,16 +46,17 @@ Beirut, Lebanon · 2009 – 2022 · 13 Years
 - Built HR and Quality functions from inception, establishing structures, procedures, and internal controls.
 - Implemented biometric fingerprint attendance and a group-wide MS Access HR database for real-time workforce visibility across affiliates.
 - Aligned policies, reporting responsibilities, and workforce planning across group entities.
-- Sustained uninterrupted ISO 9001:2015 certification through internal/external audits and compliance training.
+- Used ISO 9001 certification to embed disciplined processes; became a certified internal auditor and sustained ISO 9001:2015 compliance through audits and training.
 - Led recruitment, onboarding, learning, performance management, payroll governance, and employee relations.
+- Built a SharePoint requisition system requiring project-manager approval and phase-level justification for every material request, closing a procurement visibility gap.
 
 ### Al Wasit Group — HR & Administration Manager
 
 Dubai, UAE · 2007 – 2009
 
-- Designed organizational structures, workforce planning models, and core employee policies across multiple growing departments.
-- Introduced a standardized Employee Handbook and consistent HR practices, raising accountability across business units.
-- Managed full-cycle recruitment, UAE visa processing, and strategic HR advisory for department heads.
+- Restructured HR into functional sections covering payroll, recruitment/onboarding, employee relations, and visa/residency.
+- Introduced an Employee Handbook and workforce planning tools to clarify responsibilities across departments.
+- Brought visa/residency penalty fines to zero by fixing accountability for late submissions.
 
 ### Bemco Contracting Co. — NDIA Project — Site Administration Manager
 
@@ -76,8 +77,10 @@ Jeddah, KSA · 2004 – 2006
 
 Beirut, Lebanon · 1996 – 2003 · 7 Years
 
-- Supported 3,500+ employee enterprise operations through shift administration, payroll processing, hiring coordination, and HR reporting.
-- Digitized group fixed-asset inventories in Oracle ERP and established asset-tracking and reporting controls.
+- Progressed from site administration for approximately 400 staff across three shifts to Group HR Officer in an approximately 3,500-employee group; built Excel attendance and payroll systems.
+- Automated annual tax/NSSF reporting, cutting a 1–2 month departmental process to under a day with zero errors.
+- Led reconciliation of approximately 10,000 finance records against approximately 4,000–5,000 physical assets, flagged non-existent assets for write-off, and became Oracle fixed-assets super-user.
+- Converted approximately 200,000–300,000 accounting records overnight to meet an executive-mandated ERP migration deadline.
 
 ## Selected Governance Frameworks & Portfolio
 
