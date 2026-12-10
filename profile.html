@@ -6,7 +6,7 @@
   <title>Profile &amp; CV — Hasan Hnaineh</title>
   <meta name="description" content="Complete 1996–2025 executive career profile, Levant & GCC footprint, governance scope, certifications, and printable PDF CV of Hasan Hnaineh." />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230E4F44'/%3E%3Ctext x='50' y='66' font-size='44' text-anchor='middle' fill='%23F5F2EB' font-family='Georgia,serif'%3EHH%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=d368ddbb5f" />
+  <link rel="stylesheet" href="styles.css?v=d3fc796234" />
 
   <link rel="canonical" href="https://hhnaineh.github.io/profile.html" />
   <meta name="theme-color" content="#0E4F44" />
@@ -74,8 +74,15 @@
     </section>
 
 
+    <div class="wrap profile-tabs no-print" role="tablist" aria-label="Profile and CV sections" hidden>
+      <button type="button" class="profile-tab" role="tab" id="tab-summary" aria-controls="summary" aria-selected="false" tabindex="-1">01 · Summary</button>
+      <button type="button" class="profile-tab" role="tab" id="tab-impact" aria-controls="impact" aria-selected="false" tabindex="-1">02 · Impact</button>
+      <button type="button" class="profile-tab" role="tab" id="tab-experience" aria-controls="experience" aria-selected="false" tabindex="-1">03 · Experience</button>
+      <button type="button" class="profile-tab" role="tab" id="tab-credentials" aria-controls="credentials" aria-selected="false" tabindex="-1">04 · Capabilities &amp; Credentials</button>
+    </div>
+
     <!-- Section 01: Professional Summary -->
-    <section class="section">
+    <section class="section profile-panel" id="summary" role="tabpanel" aria-labelledby="tab-summary" tabindex="0">
       <div class="wrap editorial-split">
         <aside class="sticky-aside">
           <span class="kicker">01 · Summary</span>
@@ -86,7 +93,7 @@
     </section>
 
     <!-- Section 02: Key Achievements -->
-    <section class="section">
+    <section class="section profile-panel" id="impact" role="tabpanel" aria-labelledby="tab-impact" tabindex="0">
       <div class="wrap editorial-split">
         <aside class="sticky-aside">
           <span class="kicker">02 · Impact</span>
@@ -98,7 +105,7 @@
     </section>
 
     <!-- Section 03: Regional Rail & Career Ledger -->
-    <section class="section">
+    <section class="section profile-panel" id="experience" role="tabpanel" aria-labelledby="tab-experience" tabindex="0">
       <div class="wrap">
         <div style="margin-bottom:2rem;">
           <span class="kicker">03 · Experience · 1996 — 2025</span>
@@ -165,7 +172,7 @@
     </section>
 
     <!-- Section 04: Executive Scope Matrix & Credentials -->
-    <section class="section">
+    <section class="section profile-panel" id="credentials" role="tabpanel" aria-labelledby="tab-credentials" tabindex="0">
       <div class="wrap">
         <div style="margin-bottom:2.2rem;">
           <span class="kicker">04 · Capabilities &amp; Credentials</span>
@@ -190,6 +197,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="data.js?v=f8c282a850"></script>
-  <script src="app.js?v=3c70559310"></script>
+  <script src="app.js?v=52b62d5fd7"></script>
 </body>
 </html>

@@ -1105,6 +1105,41 @@
     els.forEach((e) => io.observe(e));
   }
 
+  function initProfileTabs() {
+    const tablist = $(".profile-tabs");
+    if (!tablist) return;
+    const tabs = $$("[role=tab]", tablist);
+    const activate = (tab, focus = false, updateHash = true) => {
+      tabs.forEach((item) => {
+        const selected = item === tab;
+        item.setAttribute("aria-selected", String(selected));
+        item.tabIndex = selected ? 0 : -1;
+        document.getElementById(item.getAttribute("aria-controls")).hidden = !selected;
+      });
+      if (focus) tab.focus();
+      if (updateHash) history.replaceState(null, "", "#" + tab.getAttribute("aria-controls"));
+      // Re-measure the career filter underline when its panel becomes visible.
+      window.dispatchEvent(new Event("resize"));
+    };
+    tabs.forEach((tab, index) => {
+      tab.addEventListener("click", () => activate(tab));
+      tab.addEventListener("keydown", (event) => {
+        let next;
+        if (event.key === "ArrowRight") next = (index + 1) % tabs.length;
+        if (event.key === "ArrowLeft") next = (index + tabs.length - 1) % tabs.length;
+        if (event.key === "Home") next = 0;
+        if (event.key === "End") next = tabs.length - 1;
+        if (next === undefined) return;
+        event.preventDefault();
+        activate(tabs[next], true);
+      });
+    });
+    const fromHash = () => tabs.find(tab => "#" + tab.getAttribute("aria-controls") === location.hash) || tabs[0];
+    tablist.hidden = false;
+    activate(fromHash(), false, false);
+    window.addEventListener("hashchange", () => activate(fromHash(), false, false));
+  }
+
   initChrome();
   initMetrics();
   initBriefAndAchievements();
@@ -1115,4 +1150,5 @@
   initWriting();
   initContact();
   initReveals();
+  initProfileTabs();
 })();

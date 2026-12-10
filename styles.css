@@ -1988,3 +1988,11 @@ input[type="range"].hairline-range::-moz-range-thumb {
  .hero-composition .metric-cell { border-top:1px solid var(--rule); border-bottom:0; padding:1rem .5rem; }
  .hero-composition .hero-actions { justify-content:flex-start; order:3; }
 }
+
+/* Profile sections: keyboard-accessible tabs, with all content kept in print. */
+.profile-tabs:not([hidden]) { display:flex; flex-wrap:wrap; gap:.4rem 1.5rem; border-bottom:1px solid var(--rule); padding-top:1.5rem; }
+.profile-tab { appearance:none; background:none; border:0; border-bottom:2px solid transparent; color:var(--muted); font:inherit; font-size:.9rem; text-align:left; padding:.85rem 0; cursor:pointer; }
+.profile-tab[aria-selected="true"] { color:var(--accent); border-bottom-color:var(--accent); font-weight:600; }
+.profile-tab:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+.profile-panel[hidden] { display:none; }
+@media print { .profile-panel[hidden] { display:block !important; } }
