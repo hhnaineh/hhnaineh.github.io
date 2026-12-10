@@ -1,5 +1,5 @@
 /* ==========================================================================
-   HASAN HNAINEH — MULTI-PAGE ARCHITECTURAL MONOGRAPH & GOVERNANCE LAB
+   HASAN HNAINEH — MULTI-PAGE ARCHITECTURAL portfolio & GOVERNANCE LAB
    Zero external runtime dependencies. Works on file:// and GitHub Pages.
    ========================================================================== */
 
@@ -377,7 +377,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     6. Case Studies Monograph (Projects Page)
+     6. Case Studies portfolio (Projects Page)
      ------------------------------------------------------------------------ */
   function initCaseStudies() {
     const listEl = $("#caseList");

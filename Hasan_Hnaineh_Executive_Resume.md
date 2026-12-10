@@ -1,16 +1,16 @@
 # Hasan Hnaineh
 
-## Senior HR Leader & Executive Business Partner
+## Senior HR & Administration Leader
 
 Regional HR Strategy · Organizational Governance · ISO 9001:2015 · HR Systems & Workforce Analytics
 
 Beirut, Lebanon (Lebanon & GCC Mobility) · +961 3 621426 · hhnaineh@gmail.com · github.com/hhnaineh
 
-## Executive Summary
+## Professional Summary
 
-C-suite and ownership advisor with 20+ years of progressive HR and administration leadership across Lebanon, UAE, Qatar, and KSA. Delivered three greenfield HR build-outs and multi-affiliate standardization for 200–3,500+ staff, combining ISO 9001:2015 auditing with payroll, biometric attendance, and Access HR digitalization. Connects workforce planning to operations through productivity KPIs, including output per employee per hour. Available for immediate executive transition across Lebanon and the GCC.
+Senior HR and administration leader with 20+ years across Lebanon, UAE, Qatar, and KSA. Built three greenfield HR functions and standardized practices across 200–3,500+ staff. Combines ISO 9001:2015 auditing, HR systems, payroll governance, and operations-linked workforce planning. Automated annual tax/NSSF reporting from a 1–2 month departmental process to under a day with zero errors. Available immediately in Lebanon and the GCC.
 
-## Selected Executive Impact
+## Selected Impact
 
 - **Greenfield HR Build-Outs (3×):** Lebanon, UAE, and KSA — organizational structures, handbooks, policies, and workforce planning.
 - **Multi-Affiliate Governance & Standardization:** 13-year progressive mandate at Araco and Affiliates aligning policies and accountability across entities.
@@ -20,7 +20,7 @@ C-suite and ownership advisor with 20+ years of progressive HR and administratio
 
 ## Core Competencies
 
-**Strategy & Org Design:** Executive HR Business Partnering · Organizational Structuring · Workforce Planning · Multi-Affiliate HR Standardization · Change Leadership
+**Strategy & Org Design:** HR Business Partnering · Organizational Structuring · Workforce Planning · Multi-Affiliate HR Standardization · Change Leadership
 
 **Governance & Quality:** ISO 9001:2015 Internal Auditing · Policy & Procedure Architecture · Labor & Social Security Compliance · Complex Employee Relations
 

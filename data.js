@@ -1,5 +1,5 @@
 /* ==========================================================================
-   HASAN HNAINEH — EXECUTIVE MONOGRAPH & GOVERNANCE LAB
+   HASAN HNAINEH — EXECUTIVE portfolio & GOVERNANCE LAB
    Single source of truth for all 6 pages.
    Contact channels and executive content shared across the portfolio.
    ========================================================================== */
@@ -8,7 +8,7 @@ window.PORTFOLIO_DATA = {
   config: {
   "name": "Hasan Hnaineh",
   "nameArabic": "حسن حنينة",
-  "role": "Senior HR Leader & Executive Business Partner",
+  "role": "Senior HR & Administration Leader",
   "location": "Beirut, Lebanon",
   "regions": "Lebanon · UAE · Qatar · KSA",
   "languages": "Arabic (Native) · English (Fluent)",
@@ -28,16 +28,16 @@ window.PORTFOLIO_DATA = {
 
   executiveSummary: {
   "en": {
-    "kicker": "Executive Positioning",
-    "headline": "Senior HR Leader & Executive Business Partner",
-    "body": "C-suite and ownership advisor with 20+ years of progressive HR and administration leadership across Lebanon, UAE, Qatar, and KSA. Delivered three greenfield HR build-outs and multi-affiliate standardization for 200–3,500+ staff, combining ISO 9001:2015 auditing with payroll, biometric attendance, and Access HR digitalization. Connects workforce planning to operations through productivity KPIs, including output per employee per hour. Available for immediate executive transition across Lebanon and the GCC.",
+    "kicker": "Professional Positioning",
+    "headline": "Senior HR & Administration Leader",
+    "body": "Senior HR and administration leader with 20+ years across Lebanon, UAE, Qatar, and KSA. Built three greenfield HR functions and standardized practices across 200–3,500+ staff. Combines ISO 9001:2015 auditing, HR systems, payroll governance, and operations-linked workforce planning. Automated annual tax/NSSF reporting from a 1–2 month departmental process to under a day with zero errors. Available immediately in Lebanon and the GCC.",
     "nowTitle": "Currently Architecting",
     "nowText": "A clean-sheet Centralized Action Control & Governance Framework benchmarked against enterprise ERPs, alongside a Living Quality Management System that converts static ISO policies into role-based procedures, workflows, onboarding training, and task-weighted workload intelligence."
   },
   "ar": {
     "kicker": "ملخص تنفيذي",
-    "headline": "قائد موارد بشرية أول وشريك أعمال تنفيذي",
-    "body": "مستشار للإدارة التنفيذية والمالكين بخبرة تتجاوز 20 عاماً في لبنان والإمارات وقطر والسعودية. أسّس ثلاث إدارات موارد بشرية ووحّد الممارسات عبر شركات تضم 200 إلى أكثر من 3,500 موظف، مع تدقيق ISO 9001:2015 ورقمنة الرواتب والحضور بالبصمة وقواعد Access. ربط تخطيط القوى العاملة بمؤشرات الإنتاج لكل موظف في الساعة. متاح للانتقال التنفيذي الفوري في لبنان والخليج.",
+    "headline": "قائد أول للموارد البشرية والإدارة",
+    "body": "قائد أول للموارد البشرية والإدارة بخبرة تتجاوز 20 عاماً في لبنان والإمارات وقطر والسعودية. أسّس ثلاث إدارات موارد بشرية ووحّد الممارسات عبر مؤسسات تضم 200 إلى أكثر من 3,500 موظف، مع خبرة في تدقيق ISO 9001:2015 وأنظمة الموارد البشرية وحوكمة الرواتب وتخطيط القوى العاملة المرتبط بالعمليات. أتمت تقارير الضرائب والضمان الاجتماعي السنوية، مختصراً عملية كانت تستغرق شهراً إلى شهرين إلى أقل من يوم دون أخطاء. متاح فوراً في لبنان ودول الخليج.",
     "nowTitle": "التركيز الاستراتيجي الحالي",
     "nowText": "تصميم إطار عمل مركزي للتحكم بالقرارات والحوكمة الإدارية وفق معايير أنظمة الـ ERP العالمية، إلى جانب إعادة هندسة نظام إدارة الجودة لتحويل السياسات إلى إجراءات عملية، ومسارات عمل، ومواد تدريبية، ومؤشرات دقيقة لقياس أعباء الوظائف."
   }
@@ -83,7 +83,7 @@ window.PORTFOLIO_DATA = {
     "category": "Strategy & Org Design",
     "proof": "",
     "skills": [
-      "Executive HR Business Partnering",
+      "HR Business Partnering",
       "Organizational Structuring",
       "Workforce Planning",
       "Multi-Affiliate HR Standardization",
@@ -211,7 +211,7 @@ window.PORTFOLIO_DATA = {
       "iso",
       "multisite"
     ],
-    "summary": "Progressive 13-year executive mandate building both HR and Quality Management departments from inception across a multi-affiliate group.",
+    "summary": "Progressive 13-year leadership responsibility building both HR and Quality Management departments from inception across a multi-affiliate group.",
     "bullets": [
       "Built HR and Quality functions from inception, establishing structures, procedures, and internal controls.",
       "Implemented biometric fingerprint attendance and a group-wide MS Access HR database for real-time workforce visibility across affiliates.",
