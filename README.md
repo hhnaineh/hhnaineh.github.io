@@ -1,30 +1,29 @@
-# Hasan Hnaineh â€” Multi-Page Executive Portfolio & Governance Lab
+# Hasan Hnaineh — HR & Administration Portfolio
 
-A zero-dependency, 6-page executive portfolio and interactive HR governance workbench crafted for **Hasan Hnaineh**.
+A static, dependency-free portfolio and online resume. Plain HTML, CSS, and vanilla JavaScript; no build step. Double-click index.html to browse locally, or serve the repository root on GitHub Pages. System fonts keep the pages independent of third-party font services.
 
-## Site Map
+## Site map
 
-- `index.html` â€” Executive overview, interactive Systems Blueprint SVG, impact metrics, bilingual brief (EN / Arabic), and page gateways.
-- `profile.html` â€” Dedicated Executive Profile & printable PDF CV, Levant â†” GCC interactive corridor map, capability-filtered timeline, competencies, and credentials.
-- `projects.html` â€” Filterable case studies covering active governance frameworks and proven field deployments, with direct links into live lab prototypes.
-- `lab.html` â€” Three working prototypes (`#lab-governance`, `#lab-qms`, `#lab-analytics`) with hash deep-linking.
-- `writing.html` â€” Topic-filterable executive essays, full reader modal, and private local Author Draft Studio (JSON & Markdown export).
-- `contact.html` â€” Engagement scopes, direct channels, and an interactive Executive Inquiry Brief composer.
+- index.html: positioning, availability, four career metrics, and bilingual professional summary.
+- profile.html: career history, regional footprint, competencies, and credentials.
+- projects.html: proven results and active governance architecture case studies.
+- lab.html: interactive governance, quality-management, and workforce prototypes. Simulation data is illustrative, not employment results.
+- writing.html: articles and a local-only draft composer.
+- contact.html: email, LinkedIn, phone, downloadable CV, and an optional introduction composer.
+- cv.html: standalone, two-page A4 resume with print controls and an optional graduation-year toggle.
 
-## Executive Resume
+## Keep the resume synchronized
 
-- `cv.html` — Standalone two-page A4 CV; no external dependencies. Print or save as PDF, with optional graduation years.
-- `Hasan_Hnaineh_Executive_Resume.md` — ATS-safe master content.
-- `Hasan_Hnaineh_Executive_Resume.pdf` — Verified two-page A4 export.
+Employment facts, summary, achievements, and competencies must match in three places: data.js (window.PORTFOLIO_DATA), cv.html, and Hasan_Hnaineh_Executive_Resume.md. The HTML CV and Markdown are hand-maintained copies; changing data.js alone does not update them. Re-export Hasan_Hnaineh_Executive_Resume.pdf after every resume change. Keep all text files UTF-8 without BOM, preserving Arabic.
 
-## Quick Preview
+## Re-export the PDF
 
-Double-click `index.html` directly in any browser â€” works cleanly over `file://` with zero build steps or dependencies.
+Open cv.html in a Chromium-based browser. Choose Print / Save as PDF, A4 portrait, CSS page size, background graphics on, headers and footers off, and 100% scale. The CSS defines 12mm top/bottom and 14mm side margins. Automated Chromium exports must use preferCSSPageSize: true and printBackground: true. Confirm exactly two A4 pages, no clipped roles, and searchable text. Graduation years are hidden by default. The intentional page break before Al Wasit begins the GCC and early-career history on page 2. Preserve the existing PDF and Markdown filenames for external links.
 
-## 30-Second Personalization
+## Photo specification — owner action
 
-Edit `config` at the top of `data.js` to update public contact channels or add an optional `linkedin` URL. All content across all 6 pages pulls automatically from `data.js`.
+Replace assets/hasan.jpg with a well-lit, head-and-shoulders portrait: square, about 480×480 pixels, under 80 KB, same filename. The current photo remains unchanged; no generated or edited face is used. The separate 1200×630 sharing card uses text and brand colors only.
 
-## Publish Free on GitHub Pages
+## Verification
 
-Push the contents of `portfolio/` to `hhnaineh.github.io` (or enable GitHub Pages on your repository root).
+Check JavaScript syntax with node --check data.js and node --check app.js. Open all seven pages locally; check console errors, internal links, 390px horizontal overflow, and both color themes. On the homepage at 1360×900, verify a two-line headline and metrics above the fold; wait about four seconds for final count-up values (20+, 4, 3,500+, 3×). Compare role bullets across all three resume sources. Recheck PDF page count and extracted text after exporting.
