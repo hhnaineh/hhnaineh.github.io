@@ -201,14 +201,12 @@
     const achEl = $("#achievementsLedger");
     if (achEl) {
       achEl.innerHTML = DATA.achievements.map((a) => `
-        <div class="ledger-row">
+        <article class="impact-card">
           <span class="ledger-idx">${esc(a.index)}</span>
-          <div>
-            <h3 class="ledger-title">${esc(a.title)}</h3>
-            <p class="ledger-desc">${esc(a.text)}</p>
-          </div>
-          <span class="ledger-meta">${esc(a.scope)}</span>
-        </div>
+          <h3>${esc(a.title)}</h3>
+          <p>${esc(a.text)}</p>
+          <span class="impact-scope">${esc(a.scope)}</span>
+        </article>
       `).join("");
     }
   }
